@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mizarus Educational Drive | Learn. Grow. Succeed. - Zimbabwe</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mizarus Educational Drive - 8 Courses, 8 Career Pages, Knowledge Hub, Coding, Business, Safety, Mentorship. Zimbabwe.">
+<link rel="icon" href="mizarus-logo.png.jpg">
+<style>
+* { box-sizing: border-box; scroll-behavior: smooth; }
+body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; background: #eaf2ff; color: #0a1a33; }
+body.dark { background: #081226; color: #fff; }
+body.dark .box { background: #13294b; color: #fff; }
+body.dark nav { background: #081226; }
+body.dark nav a { color: #ffde59; }
+body.dark .lesson-box, body.dark .testimonial, body.dark .blog, body.dark .spec, body.dark .faq, body.dark .know { background: #1a3560; color: white; }
+.notice { background: linear-gradient(90deg,#ffc107,#ffde59); color: #222; padding: 11px; font-size: 14px; font-weight: 800; text-align: center; }
+.zim { background: linear-gradient(90deg,#006400,#00a651,#006400); color: white; padding: 10px; font-weight: 800; text-align: center; }
+header { background: linear-gradient(135deg,#001f4d,#003a8c 35%,#0057b8 65%,#00a1e4); color: white; padding: 32px 20px 55px; text-align: center; position: relative; overflow: hidden; }
+header::after { content: ""; position: absolute; bottom: -42px; left: 0; right: 0; height: 82px; background: #eaf2ff; border-radius: 50% 50% 0 0; }
+header h1 { font-size: clamp(28px,6vw,44px); margin: 12px 0 6px; }
+header p { font-size: 17px; max-width: 800px; margin: 8px auto; line-height: 1.6; }
+.inspired { background: rgba(255,255,255,0.18); padding: 7px 14px; border-radius: 20px; font-style: italic; font-size: 14px; display: inline-block; }
+.header-logo { width: 180px; height: 180px; border-radius: 50%; border: 6px solid #ffc107; background: white; object-fit: cover; box-shadow: 0 14px 32px rgba(0,0,0,0.45); position: relative; z-index: 2; }
+.hero-btn { background: #ffc107; color: #001f4d; border: none; padding: 14px 34px; border-radius: 30px; font-size: 18px; font-weight: 900; cursor: pointer; margin: 8px 5px; }
+.hero-btn2 { background: white; color: #0057b8; border: none; padding: 12px 26px; border-radius: 30px; font-weight: 800; cursor: pointer; margin: 8px 5px; }
+nav { background: white; padding: 12px 8px; position: sticky; top: 0; z-index: 100; text-align: center; box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+nav a { margin: 3px; color: #0057b8; text-decoration: none; font-weight: 800; font-size: 12px; padding: 8px 9px; border-radius: 20px; display: inline-block; }
+nav a:hover { background: #0057b8; color: white; }
+.box { background: white; margin: 22px auto; max-width: 920px; padding: 28px; border-radius: 24px; text-align: left; box-shadow: 0 12px 32px rgba(0,87,184,0.1); }
+.box h2 { text-align: center; font-size: 28px; color: #003a8c; margin-top: 0; }
+body.dark .box h2 { color: #ffde59; }
+.section-tag { text-align: center; font-size: 12px; letter-spacing: 3px; font-weight: 800; color: #d99a00; }
+.box p, .box li { font-size: 16px; line-height: 1.75; }
+.center { text-align: center; }
+button { background: #0057b8; color: white; border: none; padding: 12px 26px; border-radius: 25px; font-size: 16px; font-weight: 700; cursor: pointer; }
+input, select, textarea { width: 100%; padding: 13px; margin: 8px 0; border-radius: 12px; border: 2px solid #dbe8ff; font-size: 16px; }
+.email-btn { display: inline-block; background: linear-gradient(90deg,#EA4335,#ff6b6b); color: white; padding: 13px 28px; border-radius: 25px; text-decoration: none; font-weight: 800; }
+.wa-btn { display: inline-block; background: #25D366; color: white; padding: 13px 28px; border-radius: 25px; text-decoration: none; font-weight: 800; margin: 5px; }
+.donate-btn { display: inline-block; background: linear-gradient(90deg,#ffc107,#ff9a00); color: #001f4d; padding: 13px 28px; border-radius: 25px; text-decoration: none; font-weight: 900; margin: 5px; }
+footer { background: #001f4d; color: white; padding: 30px 20px; text-align: center; line-height: 1.7; }
+.course { background: linear-gradient(135deg,#003a8c,#0057b8); color: white; border-radius: 18px; padding: 20px; margin: 14px 0; cursor: pointer; text-align: center; }
+.lesson, .career-page, .know-page { display: none; }
+.lesson.active, .career-page.active, .know-page.active { display: block; }
+.back-btn { background: #222; }
+.lesson-box { background: #f0f6ff; border-left: 6px solid #0057b8; padding: 16px; margin: 15px 0; border-radius: 12px; }
+.career-box { background: #fff8e1; border-left: 6px solid #ffc107; padding: 16px; margin: 15px 0; border-radius: 12px; }
+.know { background: #f0f6ff; border-radius: 14px; padding: 14px 16px; margin: 12px 0; border-left: 5px solid #00a651; }
+.spec { background: #f0f6ff; border-radius: 14px; padding: 14px 16px; margin: 12px 0; }
+.spec b { color: #003a8c; }
+body.dark .spec b { color: #ffde59; }
+.profile-pic { width: 135px; height: 135px; background: linear-gradient(135deg,#003a8c,#00a1e4); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 52px; font-weight: 900; margin: 0 auto 15px; border: 5px solid #ffc107; }
+.partner { background: linear-gradient(180deg,#fff,#eaf2ff); border: 2px solid #ffc107; border-radius: 20px; padding: 24px; margin: 10px auto; max-width: 640px; text-align: center; }
+.partner-logo { width: 100%; max-width: 430px; border-radius: 14px; margin: 14px 0; border: 3px solid #ffc107; background: white; }
+.vision-box { background: #fff8e1; border-left: 6px solid #ffc107; padding: 16px; margin: 15px 0; border-radius: 12px; }
+.hotline { background: #fff0f0; border: 2px solid #EA4335; border-radius: 16px; padding: 16px; margin: 12px 0; }
+.hotline a { font-size: 21px; font-weight: 800; color: #111; text-decoration: none; background: #fff; padding: 7px 15px; border-radius: 20px; display: inline-block; }
+.safe-box { background: #e8f5e9; border-left: 6px solid #25D366; padding: 16px; margin: 15px 0; border-radius: 12px; }
+.career-card { background: linear-gradient(135deg,#ffc107,#ffde59); border-radius: 18px; padding: 20px; margin: 14px 0; cursor: pointer; text-align: center; color: #001f4d; }
+.know-card { background: linear-gradient(135deg,#006400,#00a651); color: white; border-radius: 18px; padding: 20px; margin: 14px 0; cursor: pointer; text-align: center; }
+.next-btn { background: #006400; }
+.testimonial { background: #f0f6ff; border-radius: 16px; padding: 16px; margin: 12px 0; border-left: 5px solid #0057b8; }
+.stat { display: inline-block; background: linear-gradient(135deg,#003a8c,#0057b8); color: white; border-radius: 16px; padding: 18px 8px; width: 30%; min-width: 130px; margin: 5px; text-align: center; vertical-align: top; }
+.stat b { font-size: 26px; display: block; }
+.cert { border: 4px double #ffc107; background: #fffef0; color: #001f4d; padding: 24px; border-radius: 16px; text-align: center; margin-top: 15px; display: none; }
+.blog { background: #f0f6ff; border-radius: 14px; padding: 16px; margin: 10px 0; }
+.lang-btn { background: white; color: #0057b8; padding: 8px 14px; font-size: 14px; margin: 3px; }
+.badge { display: inline-block; background: white; color: #0057b8; padding: 6px 14px; border-radius: 20px; font-size: 13px; font-weight: 800; margin: 4px; }
+.timeline { border-left: 4px solid #0057b8; padding-left: 16px; margin: 14px 0; }
+.faq { background: #f0f6ff; border-radius: 14px; padding: 14px 16px; margin: 10px 0; }
+.progress-bar { background: #eaf2ff; border-radius: 20px; height: 22px; overflow: hidden; margin: 10px 0; }
+.progress-fill { background: linear-gradient(90deg,#00a651,#ffc107); height: 100%; width: 0%; transition: 0.5s; text-align: center; color: white; font-size: 13px; font-weight: 800; }
+.event { background: #fff8e1; border-left: 6px solid #ffc107; padding: 14px; margin: 10px 0; border-radius: 12px; }
+.leader { background: #f0f6ff; padding: 12px 16px; margin: 8px 0; border-radius: 12px; display: flex; justify-content: space-between; }
+.top-btn { position: fixed; bottom: 20px; right: 20px; z-index: 999; background: #ffc107; color: #001f4d; border-radius: 50%; width: 52px; height: 52px; font-size: 22px; padding: 0; }
+table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 15px; }
+th, td { border: 1px solid #dbe8ff; padding: 10px; text-align: left; }
+th { background: #003a8c; color: white; }
+code { background: #e8eefc; padding: 3px 8px; border-radius: 6px; }
+@media (max-width: 600px) { .stat { width: 100%; } }
+</style>
+</head>
+<body>
+
+<div class="notice">✨ MIZARUS EDUCATIONAL DRIVE • Learn. Grow. Succeed.</div>
+<div class="zim">🇿🇼 PROUDLY ZIMBABWEAN • MADE IN ZIMBABWE FOR ZIMBABWEAN YOUTH 🇿🇼</div>
+
+<header id="home">
+<img class="header-logo" src="mizarus-logo.png.jpg" alt="Mizarus Logo">
+<div style="margin-top:10px; letter-spacing:3px; color:#ffe27a; font-weight:800; font-size:13px;">MIZARUS EDUCATIONAL DRIVE</div>
+<h1>MIZARUS EDUCATIONAL DRIVE</h1>
+<p><b>Learn. Grow. Succeed.</b></p>
+<p>Mhondamapango Mizaru — 15, Firm Foundation Christian Academy, Harare, Zimbabwe. Founder, coder, mentor.</p>
+<p><span class="inspired">Knowledge is Power • Built for Zimbabwe</span></p>
+<br>
+<button class="hero-btn" onclick="document.getElementById('knowledge').scrollIntoView({behavior:'smooth'})">Explore Knowledge Hub →</button>
+<button class="hero-btn2" onclick="toggleDark()">🌙 Dark Mode</button>
+<button class="hero-btn2" onclick="window.print()">🖨️ Save Full Site</button>
+<br><br>
+<span class="badge">📚 Knowledge Hub</span><span class="badge">💻 8 Courses</span><span class="badge">🎓 8 Careers</span><span class="badge">🧠 100+ Facts</span>
+<br><br>
+<button class="lang-btn" onclick="setLang('en')">English</button>
+<button class="lang-btn" onclick="setLang('sn')">Shona</button>
+<button class="lang-btn" onclick="setLang('nd')">Ndebele</button>
+<p id="langText">Learn. Grow. Succeed. — Dzidza. Kura. Budirira. — Funda. Khula. Phumelela.</p>
+</header>
+
+<nav>
+<a href="#home">Home</a><a href="#knowledge">Knowledge Hub</a><a href="#courses">Courses</a><a href="#career">Career</a><a href="#quiz">Quiz</a><a href="#progress">Progress</a><a href="#events">Events</a><a href="#join">Join</a><a href="#abuse">Facing Abuse</a><a href="#partners">Partners</a><a href="#contact">Contact</a>
+</nav>
+<button class="top-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<div class="box center">
+<div class="section-tag">OUR IMPACT</div>
+<h2>We Are Growing Together 🚀</h2>
+<div class="stat"><b>500+</b>Students Inspired</div>
+<div class="stat"><b>10</b>Provinces</div>
+<div class="stat"><b>8+8+10</b>Courses + Careers + Knowledge</div>
+</div>
+
+<div class="box" id="profile">
+<div class="section-tag">MY PROFILE</div>
+<h2>Welcome To My World 👋</h2>
+<div class="profile-pic">M</div>
+<p class="center"><b>Mhondamapango Mizaru</b><br>15 | Firm Foundation Christian Academy, Harare | Founder, Mizarus Educational Drive</p>
+<p>I believe knowledge is the key that opens every door. That is why I built the Knowledge Hub — so any child, even without a textbook, can learn coding, maths, English, science, business, and life skills for free.</p>
+<div class="spec"><b>🎯 Mission:</b> No Zimbabwean child left behind in the digital world.<br><b>👀 Vision:</b> Every child can code, choose their career, and feel safe.<br><b>💎 Values:</b> Kindness, Hard Work, Honesty, Excellence, Faith, Courage.</div>
+</div>
+
+<div class="box">
+<div class="section-tag">TESTIMONIALS</div>
+<h2>What Students Say 💬</h2>
+<div id="testimonialList">
+<div class="testimonial"><b>⭐⭐⭐⭐⭐ Tariro, 14 — Harare</b><p>"Mizarus taught me my first website. Now I want to be a web developer!"</p></div>
+<div class="testimonial"><b>⭐⭐⭐⭐⭐ Tadiwa, 15 — Gweru</b><p>"Career Guidance helped me choose business + technology."</p></div>
+<div class="testimonial"><b>⭐⭐⭐⭐⭐ Nyasha, 13 — Mutare</b><p>"I felt safe and encouraged. Mizarus believes in us."</p></div>
+</div>
+<h3>Add Your Testimonial:</h3>
+<input type="text" id="testName" placeholder="Your Name, Age - City">
+<textarea id="testMsg" placeholder="What did Mizarus help you with?" rows="3"></textarea>
+<button onclick="addTestimonial()">Add My Testimonial →</button>
+</div>
+
+<div class="box">
+<div class="section-tag">LEADERBOARD</div>
+<h2>🏆 Top Learners This Month</h2>
+<div class="leader"><span>🥇 <b>Tariro M.</b> — Harare</span><span>8 Courses Done</span></div>
+<div class="leader"><span>🥈 <b>Tadiwa K.</b> — Gweru</span><span>7 Courses Done</span></div>
+<div class="leader"><span>🥉 <b>Nyasha C.</b> — Mutare</span><span>6 Courses Done</span></div>
+<div class="leader"><span>4. <b>Anesu T.</b> — Bulawayo</span><span>5 Courses Done</span></div>
+<div class="leader"><span>5. <b>Rutendo N.</b> — Masvingo</span><span>4 Courses Done</span></div>
+</div>
+
+<div class="box" id="about">
+<div class="section-tag">ABOUT US</div>
+<h2>About Mizarus Educational Drive 🇿🇼</h2>
+<p><b>Founded:</b> 2026 in Harare, Zimbabwe by Mhondamapango Mizaru.</p>
+<p><b>Who We Serve:</b> Children & youth 8-19, primary, secondary, out-of-school, in cities + rural areas.</p>
+<ul>
+<li><b>1. Teach Digital Skills:</b> 8 Courses — Computer, VB, Websites, Flowcharts, Python, AI, Entrepreneurship, Study Skills</li>
+<li><b>2. Career Guidance:</b> 8 Pages — Talent, Tech, Business, Plan, Health, Law, Agriculture, Creative Arts</li>
+<li><b>3. Knowledge Hub:</b> 10 Topics — Coding Dictionary, Maths, English, Science, Zimbabwe, Money, Life Skills, Internet Safety, Practice, Facts</li>
+<li><b>4. Safe Space:</b> Support for abuse, bullying, stress.</li>
+<li><b>5. Free Materials:</b> Notes, lessons, practice tasks</li>
+<li><b>6. Community:</b> Clubs, workshops, events, WhatsApp community</li>
+</ul>
+<div class="vision-box"><h3>🌟 Vision</h3><p>Every child in Zimbabwe should have education, technology, and hope.</p></div>
+</div>
+
+<div class="box">
+<div class="section-tag">NEWS & BLOG</div>
+<h2>📰 Latest News & Blog</h2>
+<div class="blog"><b>🔥 NEW: 8 Courses + Knowledge Hub Now Live!</b><p>We added Python, AI, Entrepreneurship, Study Skills + 10 Knowledge Topics.</p></div>
+<div class="blog"><b>💙 NEW: Blue Premium Theme</b><p>Blue + Gold HD theme to match our official logo.</p></div>
+<div class="blog"><b>🤝 Partner: KRDG — Inovatex Technologies</b><p>Building What's Next. KRDG Owned.</p></div>
+<div class="blog"><b>✍️ Why Coding Will Change Zimbabwe</b><p>One website can become a business. One app can help a community. One child who learns today can teach 100 tomorrow.</p></div>
+<div class="blog"><b>📚 How To Study Smart, Not Hard</b><p>Study 25 mins, break 5 mins. Teach someone else. Do past papers. Sleep early.</p></div>
+<div class="blog"><b>💼 5 Business Ideas For Students (No Money Needed)</b><p>1. Phone repair help 2. Design posters 3. Tutor younger students 4. Sell snacks (with permission) 5. Make websites for small shops.</p></div>
+<div class="blog"><b>💛 You Are Not Alone</b><p>Feeling sad, scared, or stressed is normal. Talk to a trusted adult, or call Childline 116.</p></div>
+</div>
+
+<div class="box" id="knowledge">
+<div class="section-tag">KNOWLEDGE HUB • EXPANDED</div>
+<h2>🧠 Knowledge Hub — Learn Everything</h2>
+<p class="center">Click any topic to open full notes:</p>
+<input type="text" id="knowSearch" placeholder="🔍 Search knowledge..." onkeyup="searchKnow()">
+<div class="know-card" data-name="coding dictionary programming" onclick="openKnow('coding')"><h3>💻 Coding Dictionary — 25 Terms</h3><p>Algorithm, Bug, Variable, Loop, Function →</p></div>
+<div class="know-card" data-name="maths formulas mathematics" onclick="openKnow('maths')"><h3>🧮 Maths Formulas</h3><p>Area, Perimeter, Profit, %, Speed →</p></div>
+<div class="know-card" data-name="english grammar essay" onclick="openKnow('english')"><h3>✍️ English Grammar + Essay Guide</h3><p>Tenses, Essay Structure →</p></div>
+<div class="know-card" data-name="science biology physics" onclick="openKnow('science')"><h3>🔬 Science — Body, Plants, Energy</h3><p>Human Body, Photosynthesis →</p></div>
+<div class="know-card" data-name="zimbabwe history provinces culture" onclick="openKnow('zim')"><h3>🇿🇼 Zimbabwe Knowledge</h3><p>10 Provinces, Heroes, Economy →</p></div>
+<div class="know-card" data-name="business money tax entrepreneurship" onclick="openKnow('money')"><h3>💰 Money & Business Knowledge</h3><p>Profit, Budget, Tax, Saving →</p></div>
+<div class="know-card" data-name="life skills confidence time health" onclick="openKnow('life')"><h3>💡 Life Skills</h3><p>Confidence, Time, Health →</p></div>
+<div class="know-card" data-name="internet safety online cyber" onclick="openKnow('safety')"><h3>🛡️ Internet Safety</h3><p>Passwords, Scams, Social Media →</p></div>
+<div class="know-card" data-name="practice questions quiz exam" onclick="openKnow('practice')"><h3>🎯 30 Practice Questions</h3><p>Maths, English, Coding →</p></div>
+<div class="know-card" data-name="daily facts did you know" onclick="openKnow('facts')"><h3>✨ Daily Facts</h3><p>30 Amazing Facts →</p></div>
+</div>
+
+<div class="box know-page" id="know-coding"><button class="back-btn" onclick="closeKnow()">← Back</button><h2>💻 Coding Dictionary — 25 Terms</h2><div class="know"><b>1. Algorithm:</b> Step-by-step instructions. Like a recipe.<br><b>2. Variable:</b> A box that stores info. Eg. <code>name = "Mizaru"</code><br><b>3. Bug:</b> Mistake in code.<br><b>4. Debug:</b> Finding and fixing bugs.<br><b>5. Loop:</b> Repeat something.<br><b>6. Function:</b> Reusable block of code.<br><b>7. HTML:</b> Structure of websites.<br><b>8. CSS:</b> Style / colours.<br><b>9. JavaScript:</b> Makes websites interactive.<br><b>10. Python:</b> Easy language for AI, apps, websites.<br><b>11. Database:</b> Where apps store data.<br><b>12. Server:</b> Powerful computer that stores websites.<br><b>13. App:</b> Program on phone/computer.<br><b>14. AI:</b> Computer that learns from data.<br><b>15. Internet:</b> Network connecting computers.<br><b>16. Browser:</b> Chrome, Edge.<br><b>17. URL:</b> Address of website.<br><b>18. Password:</b> Secret code.<br><b>19. Download:</b> Copy from internet to device.<br><b>20. Upload:</b> Send to internet.<br><b>21. Cloud:</b> Storing files on internet.<br><b>22. Coding:</b> Writing instructions for computer.<br><b>23. Frontend:</b> What user sees. <b>Backend:</b> Behind.<br><b>24. Open Source:</b> Code anyone can use.<br><b>25. Compiler:</b> Turns code into working program.</div><button onclick="closeKnow()">← Back</button></div>
+<div class="box know-page" id="know-maths"><button class="back-btn" onclick="closeKnow()">← Back</button><h2>🧮 Maths Formulas</h2><div class="know"><b>Area Rectangle:</b> Length × Width<br><b>Area Square:</b> Side × Side<br><b>Area Triangle:</b> ½ × Base × Height<br><b>Area Circle:</b> π × r²<br><b>Perimeter Rectangle:</b> 2 × (L + W)<br><b>Percentage:</b> (Part ÷ Whole) × 100<br><b>Profit:</b> Selling − Cost<br><b>Speed:</b> Distance ÷ Time<br><b>Average:</b> Sum ÷ Number<br><b>Simple Interest:</b> (P × R × T) ÷ 100</div><button onclick="closeKnow()">← Back</button></div>
+<div class="box know-page" id="know-english"><button class="back-btn" onclick="closeKnow()">← Back</button><h2>✍️ English Grammar + Essay Guide</h2><div class="know"><b>Tenses:</b> Present: I learn. Past: I learned. Future: I will learn.<br><b>Essay Structure:</b> 1. Introduction 2. Body 1 3. Body 2 4. Body 3 5. Conclusion.</div><button onclick="closeKnow()">← Back</button></div>
+<div class="box know-page" id="know-science"><button class="back-btn" onclick="closeKnow()">← Back</button><h2>🔬 Science</h2><div class="know"><b>Human Body:</b> Heart pumps blood. Lungs help breathe. Brain controls body. Bones = 206 in adult.<br><b>Plants:</b> Photosynthesis = sunlight + water + CO₂ → food + oxygen.<br><b>Water:</b> H₂O. Boils 100°C, Freezes 0°C.</div><button onclick="closeKnow()">← Back</button></div>
+<div class="box know-page" id="know-zim"><button class="back-btn" onclick="closeKnow()">← Back</button><h2>🇿🇼 Zimbabwe Knowledge</h2><div class="know"><b>10 Provinces:</b> Harare, Bulawayo, Manicaland, Mash Central, Mash East, Mash West, Masvingo, Mat North, Mat South, Midlands<br><b>Capital:</b> Harare | <b>Languages:</b> 16 official!<br><b>Great Zimbabwe:</b> Ancient stone city. Zimbabwe = "House of Stone".<br><b>Victoria Falls:</b> Mosi-oa-Tunya = "The Smoke That Thunders".</div><button onclick="closeKnow()">← Back</button></div>
+<div class="box know-page" id="know-money"><button class="back-btn" onclick="closeKnow()">← Back</button><h2>💰 Money & Business</h2><div class="know"><b>Budget:</b> Income − Expenses = Savings.<br><b>50/30/20:</b> 50% Needs, 30% Wants, 20% Savings.<br><b>Tax:</b> ZIMRA collects tax. VAT = 15%. Good businesses pay tax.</div><button onclick="closeKnow()">← Back</button></div>
+<div class="box know-page" id="know-life"><button class="back-btn" onclick="closeKnow()">← Back</button><h2>💡 Life Skills</h2><div class="know"><b>Confidence:</b> Stand tall, speak slowly, prepare, practice.<br><b>Health:</b> Water, vegetables, exercise, sleep 8 hours.<br><b>SMART Goals:</b> Specific, Measurable, Achievable, Realistic, Time-bound.</div><button onclick="closeKnow()">← Back</button></div>
+<div class="box know-page" id="know-safety"><button class="back-btn" onclick="closeKnow()">← Back</button><h2>🛡️ Internet Safety</h2><div class="know"><b>Strong Password:</b> 12+ chars, letters + numbers + symbols. Never share.<br><b>Scams:</b> "You won $1000, send EcoCash first" — SCAM.</div><button onclick="closeKnow()">← Back</button></div>
+<div class="box know-page" id="know-practice"><button class="back-btn" onclick="closeKnow()">← Back</button><h2>🎯 Practice Questions</h2><div class="know"><b>Maths:</b> 25+37=62, 12×8=96, 50% of 200=100<br><b>English:</b> Past of "go"=went, Plural of "child"=children<br><b>General:</b> Capital=Harare, Provinces=10, Water=H₂O</div><div class="know"><b>Quick Quiz:</b> 15×4? <button onclick="alert('Correct! 60 ✅')">60</button> <button onclick="alert('Try again!')">50</button> | Capital? <button onclick="alert('Correct! Harare ✅')">Harare</button> <button onclick="alert('Try again!')">Mutare</button></div><button onclick="closeKnow()">← Back</button></div>
+<div class="box know-page" id="know-facts"><button class="back-btn" onclick="closeKnow()">← Back</button><h2>✨ Did You Know? — 30 Facts</h2><div class="know">1. Brain has ~86 billion neurons. 2. Zimbabwe has 16 official languages. 3. Honey never expires. 4. First bug was a real moth. 5. Python named after Monty Python. 6. Victoria Falls twice height of Niagara. 7. Heart beats ~100,000 times a day. 8. Great Zimbabwe walls built without cement. 9. Google started in garage. 10. Microsoft started 1975. 11. Light from Sun takes 8 mins. 12. Bananas are berries! 13. First website still online (1991). 14. Mbira is 1000+ years old. 15. You can learn coding with just a phone. 16. EcoCash launched 2011. 17. Water covers 71% Earth. 18. Humans share 60% DNA with bananas! 19. First programmer was Ada Lovelace. 20. Phone more powerful than NASA 1969 computers. 21. Reading 20 mins/day = 1.8M words/year. 22. Zimbabwe = House of Stone. 23. Ants don't have lungs. 24. 'E' most used letter. 25. Learn 1 thing daily = 365/year. 26. Sadza from mealie meal. 27. Sun = 1.3M Earths volume. 28. Typing improves with practice. 29. Every Zimbabwean child can code. 30. You chose to learn — that's power!</div><button onclick="closeKnow()">← Back</button></div>
+
+<div class="box" id="courses">
+<div class="section-tag">LEARN WITH US • 8 COURSES</div>
+<h2 class="center">What We Teach 📚</h2>
+<input type="text" id="searchBox" placeholder="🔍 Search courses..." onkeyup="searchCourses()">
+<div class="course" data-name="computer basics" onclick="openLesson('computer')"><h3>💻 1. Computer Basics</h3><p>Beginner • 4 Weeks →</p></div>
+<div class="course" data-name="visual basic coding" onclick="openLesson('vb')"><h3>📘 2. Visual Basic Coding</h3><p>Beginner • 5 Weeks →</p></div>
+<div class="course" data-name="websites html" onclick="openLesson('web')"><h3>🌐 3. How To Create Websites</h3><p>Beginner • 4 Weeks →</p></div>
+<div class="course" data-name="flowcharts logic" onclick="openLesson('flow')"><h3>📊 4. Flowcharts & Logic</h3><p>All Levels • 3 Weeks →</p></div>
+<div class="course" data-name="python" onclick="openLesson('python')"><h3>🐍 5. Python Programming</h3><p>Beginner • 5 Weeks →</p></div>
+<div class="course" data-name="ai artificial intelligence" onclick="openLesson('ai')"><h3>🤖 6. AI Basics</h3><p>Beginner • 3 Weeks →</p></div>
+<div class="course" data-name="business entrepreneurship" onclick="openLesson('business')"><h3>💼 7. Entrepreneurship</h3><p>All Levels • 4 Weeks →</p></div>
+<div class="course" data-name="study maths english" onclick="openLesson('study')"><h3>📚 8. Study Skills: Maths & English</h3><p>All Levels • 3 Weeks →</p></div>
+</div>
+
+<div class="box lesson" id="lesson-computer"><button class="back-btn" onclick="closeLessons()">← Back</button><h2>💻 Computer Basics</h2><div class="lesson-box"><p>Input → Process → Output. Hardware vs Software. <b>Final Project:</b> Type CV in Word.</p></div><button onclick="finishLesson('Computer Basics')">✅ Finish & Get Certificate</button> <button onclick="markDone('Computer Basics')">✅ Mark Done</button></div>
+<div class="box lesson" id="lesson-vb"><button class="back-btn" onclick="closeLessons()">← Back</button><h2>📘 Visual Basic</h2><div class="lesson-box"><p><code>Label1.Text = "Hello!"</code> Variables, If/Else. <b>Final:</b> Calculator App.</p></div><button onclick="finishLesson('Visual Basic Coding')">✅ Finish & Get Certificate</button> <button onclick="markDone('Visual Basic Coding')">✅ Mark Done</button></div>
+<div class="box lesson" id="lesson-web"><button class="back-btn" onclick="closeLessons()">← Back</button><h2>🌐 Websites</h2><div class="lesson-box"><p>HTML = Structure, CSS = Style. <b>Final:</b> Personal website.</p></div><button onclick="finishLesson('How To Create Websites')">✅ Finish & Get Certificate</button> <button onclick="markDone('How To Create Websites')">✅ Mark Done</button></div>
+<div class="box lesson" id="lesson-flow"><button class="back-btn" onclick="closeLessons()">← Back</button><h2>📊 Flowcharts</h2><div class="lesson-box"><p>Oval, Rectangle, Diamond, Parallelogram. <b>Final:</b> Flowchart for joining Mizarus.</p></div><button onclick="finishLesson('Flowcharts & Logic')">✅ Finish & Get Certificate</button> <button onclick="markDone('Flowcharts & Logic')">✅ Mark Done</button></div>
+<div class="box lesson" id="lesson-python"><button class="back-btn" onclick="closeLessons()">← Back</button><h2>🐍 Python</h2><div class="lesson-box"><p><code>print("Hello Zimbabwe!")</code> Variables, If/Else, Loops. <b>Final:</b> Quiz App.</p></div><button onclick="finishLesson('Python Programming')">✅ Finish & Get Certificate</button> <button onclick="markDone('Python Programming')">✅ Mark Done</button></div>
+<div class="box lesson" id="lesson-ai"><button class="back-btn" onclick="closeLessons()">← Back</button><h2>🤖 AI Basics</h2><div class="lesson-box"><p>AI = Computer learns from data. Use AI to learn, not cheat.</p></div><button onclick="finishLesson('AI Basics')">✅ Finish & Get Certificate</button> <button onclick="markDone('AI Basics')">✅ Mark Done</button></div>
+<div class="box lesson" id="lesson-business"><button class="back-btn" onclick="closeLessons()">← Back</button><h2>💼 Entrepreneurship</h2><div class="lesson-box"><p>Problem + People + Solution = Business. <b>Final:</b> 1-page business plan.</p></div><button onclick="finishLesson('Entrepreneurship')">✅ Finish & Get Certificate</button> <button onclick="markDone('Entrepreneurship')">✅ Mark Done</button></div>
+<div class="box lesson" id="lesson-study"><button class="back-btn" onclick="closeLessons()">← Back</button><h2>📚 Study Skills</h2><div class="lesson-box"><p>Maths: Practice daily. English: Read 10 mins, 5 new words daily.</p></div><button onclick="finishLesson('Study Skills')">✅ Finish & Get Certificate</button> <button onclick="markDone('Study Skills')">✅ Mark Done</button></div>
+
+<div class="box" id="career">
+<div class="section-tag">YOUR FUTURE • 8 PAGES</div>
+<h2 class="center">🎓 Career Guidance</h2>
+<div class="career-card" onclick="openCareer(1)"><h3>📖 Page 1: Discover Talent</h3><p>Click →</p></div>
+<div class="career-card" onclick="openCareer(2)"><h3>💻 Page 2: Technology</h3><p>Click →</p></div>
+<div class="career-card" onclick="openCareer(3)"><h3>💼 Page 3: Business, Tax & Innovation</h3><p>Click →</p></div>
+<div class="career-card" onclick="openCareer(4)"><h3>🛤️ Page 4: Choose & Plan</h3><p>Click →</p></div>
+<div class="career-card" onclick="openCareer(5)"><h3>🏥 Page 5: Health</h3><p>Click →</p></div>
+<div class="career-card" onclick="openCareer(6)"><h3>⚖️ Page 6: Law & Leadership</h3><p>Click →</p></div>
+<div class="career-card" onclick="openCareer(7)"><h3>🌾 Page 7: Agriculture</h3><p>Click →</p></div>
+<div class="career-card" onclick="openCareer(8)"><h3>🎨 Page 8: Creative Arts</h3><p>Click →</p></div>
+</div>
+<div class="box career-page" id="career-1"><button class="back-btn" onclick="closeCareer()">← Back</button><h2>📖 Page 1: Discover Talent</h2><div class="career-box"><p>What do you enjoy? What are you good at? What problem in Zimbabwe do you want to solve?</p></div><button class="next-btn" onclick="openCareer(2)">Next →</button></div>
+<div class="box career-page" id="career-2"><button class="back-btn" onclick="closeCareer()">← Back</button><h2>💻 Page 2: Tech</h2><div class="career-box"><p>Web Developer, Software Developer, Repair, Designer, AI, IT Support.</p></div><button class="next-btn" onclick="openCareer(3)">Next →</button></div>
+<div class="box career-page" id="career-3"><button class="back-btn" onclick="closeCareer()">← Back</button><h2>💼 Page 3: Business</h2><div class="career-box"><p>Entrepreneur, Accountant, Tax Consultant, Innovator — like Inovatex Technologies.</p></div><button class="next-btn" onclick="openCareer(4)">Next →</button></div>
+<div class="box career-page" id="career-4"><button class="back-btn" onclick="closeCareer()">← Back</button><h2>🛤️ Page 4: Plan</h2><div class="career-box"><p>Year 1: Learn basics | Year 2: 3 projects | Year 3: Mentorship | Year 4: Internship | Year 5: Work / Business</p></div><button class="next-btn" onclick="openCareer(5)">Next →</button></div>
+<div class="box career-page" id="career-5"><button class="back-btn" onclick="closeCareer()">← Back</button><h2>🏥 Page 5: Health</h2><div class="career-box"><p>Doctor, Nurse, Pharmacist, Lab Scientist, Counsellor.</p></div><button class="next-btn" onclick="openCareer(6)">Next →</button></div>
+<div class="box career-page" id="career-6"><button class="back-btn" onclick="closeCareer()">← Back</button><h2>⚖️ Page 6: Law</h2><div class="career-box"><p>Lawyer, Judge, Teacher, Police, Leader.</p></div><button class="next-btn" onclick="openCareer(7)">Next →</button></div>
+<div class="box career-page" id="career-7"><button class="back-btn" onclick="closeCareer()">← Back</button><h2>🌾 Page 7: Agriculture</h2><div class="career-box"><p>Farmer, AgriTech, Vet, Food Scientist. Farming + Tech = Big Future.</p></div><button class="next-btn" onclick="openCareer(8)">Next →</button></div>
+<div class="box career-page" id="career-8"><button class="back-btn" onclick="closeCareer()">← Back</button><h2>🎨 Page 8: Creative</h2><div class="career-box"><p>Designer, Musician, YouTuber, Photographer, Writer.</p></div><button onclick="openCareer(1)">← Start Again</button></div>
+
+<div class="box" id="quiz">
+<div class="section-tag">FUN QUIZ</div>
+<h2>🎯 What Career Fits You?</h2>
+<p>1. What do you love most?</p>
+<select id="q1"><option value="tech">Puzzles & Computers</option><option value="business">Money & Business</option><option value="art">Drawing & Stories</option><option value="help">Helping People</option><option value="health">Health</option><option value="agri">Farming & Nature</option></select>
+<p>2. What would you do on free day?</p>
+<select id="q2"><option value="tech">Build website</option><option value="business">Sell something</option><option value="art">Draw / Sing</option><option value="help">Help friend</option><option value="health">Help sick person</option><option value="agri">Work in garden</option></select>
+<button onclick="doQuiz()">See My Result →</button>
+<p id="quizResult" style="font-weight:800; font-size:18px;"></p>
+</div>
+
+<div class="box" id="progress">
+<div class="section-tag">YOUR PROGRESS</div>
+<h2>📊 My Learning Progress</h2>
+<div class="progress-bar"><div class="progress-fill" id="progressFill">0%</div></div>
+<p id="progressText" class="center"><b>0 / 8 Courses Completed</b></p>
+<div id="progressList"></div>
+<button onclick="resetProgress()">Reset Progress</button>
+</div>
+
+<div class="box">
+<div class="section-tag">STUDY HELP</div>
+<h2>📚 Study Timetable + Exam Tips</h2>
+<table>
+<tr><th>Time</th><th>What To Do</th></tr>
+<tr><td>4pm - 4:30pm</td><td>Homework + Review</td></tr>
+<tr><td>4:30 - 5pm</td><td>Coding Practice</td></tr>
+<tr><td>5pm - 5:30pm</td><td>Break + Water + Snack</td></tr>
+<tr><td>5:30 - 6pm</td><td>Read / Past Papers</td></tr>
+<tr><td>Evening</td><td>Rest, Sleep Early</td></tr>
+</table>
+</div>
+
+<div class="box" id="events">
+<div class="section-tag">EVENTS</div>
+<h2>📅 Upcoming Events</h2>
+<div class="event"><b>Sat, 24 Jan 2026 — Coding Workshop: Build Your First Website</b><p>10am - 12pm | Harare + Online | FREE</p></div>
+<div class="event"><b>Sat, 31 Jan 2026 — Career Guidance Day</b><p>10am | Discover talent, meet mentors</p></div>
+<div class="event"><b>Sat, 7 Feb 2026 — Knowledge Hub Quiz Day</b><p>10am | Maths, English, Coding Quiz + Prizes</p></div>
+</div>
+
+<div class="box" id="join">
+<div class="section-tag">JOIN US</div>
+<h2>📝 Join Mizarus Educational Drive</h2>
+<p>Free to join. Any student 8-19 in Zimbabwe.</p>
+<input type="text" id="joinName" placeholder="Your Full Name *">
+<input type="number" id="joinAge" placeholder="Your Age">
+<input type="text" id="joinSchool" placeholder="Your School">
+<select id="joinInterest"><option>Computer Basics</option><option>Visual Basic Coding</option><option>How To Create Websites</option><option>Flowcharts & Logic</option><option>Python Programming</option><option>AI Basics</option><option>Entrepreneurship</option><option>Study Skills</option><option>Career Guidance</option><option>Knowledge Hub</option></select>
+<button onclick="joinNow()">Join Now & Get Certificate →</button>
+<div class="cert" id="certBox"><p>🏆 CERTIFICATE 🏆</p><h3>MIZARUS EDUCATIONAL DRIVE</h3><p>This certifies that</p><h2 id="certName">Your Name</h2><p>Has joined Mizarus and completed</p><p><b id="certCourse">Course</b></p><p>Learn. Grow. Succeed. • Harare, Zimbabwe • 2026</p><p><i>Signed: Mhondamapango Mizaru, Founder</i></p><button onclick="window.print()">🖨️ Print Certificate</button></div>
+<h3>📧 Newsletter:</h3><input type="text" id="newsEmail" placeholder="Email or WhatsApp"><button onclick="joinNewsletter()">Subscribe →</button><p id="newsMsg"></p>
+</div>
+
+<div class="box" id="abuse">
+<div class="section-tag" style="color:#EA4335;">SAFETY FIRST • ZIMBABWE</div>
+<h2>🛡️ Facing Abuse — You Are Not Alone</h2>
+<p>If you or someone you know is being hurt, bullied, abused, or feels unsafe — <b>tell a trusted adult right away.</b> Abuse is never your fault.</p>
+<div class="safe-box"><ul><li>1. Get to safe place</li><li>2. Tell trusted adult</li><li>3. Call free hotline below</li></ul></div>
+<h3 class="center">📞 Free Hotlines — Tap to Call</h3>
+<div class="hotline"><h3>🧒 Childline Zimbabwe</h3><a href="tel:116">📞 Call 116</a><p>WhatsApp: 0719 116 116 / 0732 116 116</p></div>
+<div class="hotline"><h3>🧑 Youth Advocates</h3><a href="tel:393">📞 Call 393</a></div>
+<div class="hotline"><h3>💜 Musasa — GBV</h3><a href="tel:08080074">📞 08080074</a></div>
+<div class="hotline"><h3>📞 National GBV Call Centre</h3><a href="tel:575">📞 Call 575</a></div>
+<div class="hotline"><h3>👮 ZRP Victim Friendly Unit</h3><a href="tel:08080544">📞 08080544</a></div>
+<div class="hotline"><h3>👮 ZRP Complaints Desk</h3><a href="tel:0242703631">📞 (0242) 703 631</a></div>
+<div class="hotline"><h3>🏥 Adult Rape Clinic</h3><a href="tel:08080472">📞 08080472</a></div>
+<div class="hotline"><h3>🚨 Emergency</h3><a href="tel:999">📞 999</a> | <a href="tel:995">📞 Police 995</a></div>
+</div>
+
+<div class="box" id="future">
+<div class="section-tag">OUR DREAM • ROADMAP</div>
+<h2>The Future — For Zimbabwe ✨</h2>
+<div class="timeline"><div><b>2026:</b> Website, 8 courses, 8 careers, Knowledge Hub, partner KRDG — Inovatex Technologies.</div><div><b>2027:</b> Clubs in 20 schools, YouTube lessons, 5,000 students.</div><div><b>2028:</b> Clubs in all 10 provinces, mentorship, business expo.</div><div><b>2030:</b> National youth movement.</div></div>
+</div>
+
+<div class="box center" id="partners">
+<div class="section-tag">IN PARTNERSHIP</div>
+<h2>Our Partner in Zimbabwe 🤝</h2>
+<div class="partner">
+<img class="partner-logo" src="krdg-logo.jpg.jpg" alt="KRDG Logo">
+<h3>KRDG</h3><p><i>THE POWER OF EXCELLENCE</i></p>
+<hr>
+<img class="partner-logo" src="inovatex-logo.jpg.jpg" alt="Inovatex Technologies Logo">
+<h3>Inovatex Technologies</h3>
+<p><b>Building What's Next. • KRDG OWNED</b></p>
+<p>KRDG — Inovatex Technologies is a Zimbabwean company building technology, innovation, and business solutions.</p>
+</div>
+</div>
+
+<div class="box" id="specs">
+<div class="section-tag">WEBSITE SPECS</div>
+<h2>⚙️ Website Specifications</h2>
+<div class="spec"><b>Built With:</b> HTML + CSS + JavaScript<br><b>Theme:</b> Royal Blue (#0057B8) + Gold (#FFC107) + White<br><b>Courses:</b> 8 Courses<br><b>Career Pages:</b> 8 Pages<br><b>Knowledge Hub:</b> 10 Topics, 100+ Facts<br><b>Files:</b> index.html + mizarus-logo.png.jpg + krdg-logo.jpg.jpg + inovatex-logo.jpg.jpg</div>
+</div>
+
+<div class="box" id="faq">
+<div class="section-tag">QUESTIONS</div>
+<h2>❓ Frequently Asked Questions</h2>
+<div class="faq"><b>1. Is Mizarus free?</b><p>Yes! All lessons are FREE.</p></div>
+<div class="faq"><b>2. Do I need a laptop?</b><p>No. Start with phone.</p></div>
+<div class="faq"><b>3. How old to join?</b><p>8-19. Younger or older welcome too.</p></div>
+<div class="faq"><b>4. How do I get certificate?</b><p>Fill Join Form or finish a lesson, then Print Certificate.</p></div>
+<div class="faq"><b>5. I feel unsafe. What do I do?</b><p>Tell trusted adult + call Childline 116 or ZRP 08080544.</p></div>
+<div class="faq"><b>6. How can schools partner?</b><p>Email Mhondamizaru@gmail.com or call 0787556373.</p></div>
+<div class="faq"><b>7. Can I learn without internet?</b><p>Yes! Print lessons, practice on paper.</p></div>
+<div class="faq"><b>8. How can I support Mizarus?</b><p>Donate, share website, volunteer, or partner.</p></div>
+</div>
+
+<div class="box center">
+<div class="section-tag">SUPPORT US</div>
+<h2>💛 Support Mizarus</h2>
+<a class="donate-btn" href="mailto:Mhondamizaru@gmail.com?subject=I Want To Support Mizarus">💛 Donate / Support Us</a>
+<a class="wa-btn" href="https://wa.me/263787556373?text=Hi%20Mizarus!%20I%20want%20to%20join">💬 Join WhatsApp Community</a>
+</div>
+
+<div class="box center" id="contact">
+<div class="section-tag">GET IN TOUCH</div>
+<h2>Contact Me — Zimbabwe 📞</h2>
+<p>Phone: 0787556373<br>Email: Mhondamizaru@gmail.com<br>Harare, Zimbabwe<br>Response: Within 24 hours</p>
+<input type="text" id="contactName" placeholder="Your Name">
+<textarea id="contactMsg" placeholder="Your Message..." rows="3"></textarea>
+<button onclick="sendContact()">Send Message →</button>
+<p id="contactResult"></p>
+<br><a class="email-btn" href="mailto:Mhondamizaru@gmail.com">Send Email Directly</a>
+</div>
+
+<footer>
+<p>© 2026 Mizarus Educational Drive — Zimbabwe. All Rights Reserved.</p>
+<p><b>Sitemap:</b> Home | Knowledge Hub | Courses (8) | Career (8 Pages) | Quiz | Join | Facing Abuse | Future | Partners | Specs | FAQ | Contact</p>
+<p>Designed by Mhondamapango Mizaru • In Partnership with KRDG — Inovatex Technologies • Learn. Grow. Succeed.</p>
+</footer>
+
+<script>
+let doneCourses = [];
+const allCourses = ["Computer Basics","Visual Basic Coding","How To Create Websites","Flowcharts & Logic","Python Programming","AI Basics","Entrepreneurship","Study Skills"];
+function toggleDark(){ document.body.classList.toggle('dark'); }
+function setLang(l){
+  const t = document.getElementById('langText');
+  if(l==='sn') t.innerText = "Dzidza. Kura. Budirira. — Learn. Grow. Succeed. (Shona)";
+  else if(l==='nd') t.innerText = "Funda. Khula. Phumelela. — Learn. Grow. Succeed. (Ndebele)";
+  else t.innerText = "Learn. Grow. Succeed. — Dzidza. Kura. Budirira. — Funda. Khula. Phumelela.";
+}
+function searchCourses(){
+  let q = document.getElementById('searchBox').value.toLowerCase().trim();
+  document.querySelectorAll('.course').forEach(c=>{ c.style.display = c.getAttribute('data-name').includes(q) ? 'block' : 'none'; });
+}
+function searchKnow(){
+  let q = document.getElementById('knowSearch').value.toLowerCase().trim();
+  document.querySelectorAll('.know-card').forEach(c=>{ c.style.display = c.getAttribute('data-name').includes(q) ? 'block' : 'none'; });
+}
+function openKnow(name){
+  document.querySelectorAll('.know-page').forEach(l=>l.classList.remove('active'));
+  const el = document.getElementById('know-'+name);
+  if(el){ el.classList.add('active'); el.scrollIntoView({behavior:'smooth'}); }
+}
+function closeKnow(){
+  document.querySelectorAll('.know-page').forEach(l=>l.classList.remove('active'));
+  document.getElementById('knowledge').scrollIntoView({behavior:'smooth'});
+}
+function openLesson(name){
+  document.querySelectorAll('.lesson').forEach(l=>l.classList.remove('active'));
+  const el = document.getElementById('lesson-'+name);
+  if(el){ el.classList.add('active'); el.scrollIntoView({behavior:'smooth'}); }
+}
+function closeLessons(){
+  document.querySelectorAll('.lesson').forEach(l=>l.classList.remove('active'));
+  document.getElementById('courses').scrollIntoView({behavior:'smooth'});
+}
+function openCareer(n){
+  document.querySelectorAll('.career-page').forEach(l=>l.classList.remove('active'));
+  const el = document.getElementById('career-'+n);
+  if(el){ el.classList.add('active'); el.scrollIntoView({behavior:'smooth'}); }
+}
+function closeCareer(){
+  document.querySelectorAll('.career-page').forEach(l=>l.classList.remove('active'));
+  document.getElementById('career').scrollIntoView({behavior:'smooth'});
+}
+function doQuiz(){
+  const a = document.getElementById('q1').value; const b = document.getElementById('q2').value;
+  let r = document.getElementById('quizResult');
+  if(a==='tech' || b==='tech') r.innerText = "💻 Your fit: TECHNOLOGY! Try Web, Coding, AI, or IT Support.";
+  else if(a==='business' || b==='business') r.innerText = "💼 Your fit: BUSINESS & INNOVATION! Try Accounting, Tax, Entrepreneurship — like Inovatex Technologies.";
+  else if(a==='art' || b==='art') r.innerText = "🎨 Your fit: CREATIVE ARTS! Try Design, Media, Music, or Art.";
+  else if(a==='health' || b==='health') r.innerText = "🏥 Your fit: HEALTH! Try Doctor, Nurse, Pharmacist, or Counselling.";
+  else if(a==='agri' || b==='agri') r.innerText = "🌾 Your fit: AGRICULTURE! Try Farming, AgriTech, or Vet.";
+  else r.innerText = "💛 Your fit: HELPING PROFESSIONS! Try Teaching, Nursing, Law, or Counselling.";
+}
+function joinNow(){
+  const name = document.getElementById('joinName').value.trim() || "Mizarus Student";
+  const course = document.getElementById('joinInterest').value;
+  document.getElementById('certName').innerText = name;
+  document.getElementById('certCourse').innerText = course;
+  document.getElementById('certBox').style.display = 'block';
+  document.getElementById('certBox').scrollIntoView({behavior:'smooth'});
+  alert("Welcome " + name + "! You joined Mizarus. Your certificate is ready below.");
+}
+function finishLesson(course){
+  const name = document.getElementById('joinName').value.trim() || "Mizarus Student";
+  document.getElementById('certName').innerText = name;
+  document.getElementById('certCourse').innerText = course;
+  document.getElementById('certBox').style.display = 'block';
+  document.getElementById('certBox').scrollIntoView({behavior:'smooth'});
+}
+function markDone(course){
+  if(!doneCourses.includes(course)) doneCourses.push(course);
+  updateProgress();
+  alert(course + " marked as done! Keep going!");
+}
+function updateProgress(){
+  let pct = Math.round((doneCourses.length / allCourses.length) * 100);
+  document.getElementById('progressFill').style.width = pct + "%";
+  document.getElementById('progressFill').innerText = pct + "%";
+  document.getElementById('progressText').innerHTML = "<b>" + doneCourses.length + " / 8 Courses Completed</b> — " + doneCourses.join(", ");
+  let html = "";
+  allCourses.forEach(c=>{ html += "<div style='padding:6px;'>" + (doneCourses.includes(c) ? "✅ " : "⬜ ") + c + "</div>"; });
+  document.getElementById('progressList').innerHTML = html;
+}
+function resetProgress(){ doneCourses = []; updateProgress(); }
+function addTestimonial(){
+  const n = document.getElementById('testName').value.trim() || "Anonymous Student";
+  const m = document.getElementById('testMsg').value.trim() || "Mizarus helped me learn and grow!";
+  const div = document.createElement('div');
+  div.className = 'testimonial';
+  div.innerHTML = "<b>⭐⭐⭐⭐⭐ " + n + "</b><p>\"" + m + "\"</p>";
+  document.getElementById('testimonialList').appendChild(div);
+  alert("Thank you! Your testimonial was added.");
+}
+function joinNewsletter(){
+  const e = document.getElementById('newsEmail').value.trim();
+  if(!e) { document.getElementById('newsMsg').innerText = "Please enter your email or WhatsApp number."; return; }
+  document.getElementById('newsMsg').innerText = "✅ Thank you! You are subscribed to Mizarus Newsletter.";
+}
+function sendContact(){
+  const n = document.getElementById('contactName').value.trim() || "Friend";
+  const m = document.getElementById('contactMsg').value.trim();
+  if(!m) { document.getElementById('contactResult').innerText = "Please type your message first."; return; }
+  document.getElementById('contactResult').innerText = "✅ Thank you " + n + "! Your message was received. Email us at Mhondamizaru@gmail.com or WhatsApp 0787556373.";
+}
+updateProgress();
+</script>
+</body>
+</html>
