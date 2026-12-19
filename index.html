@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -12,6 +11,16 @@
 <style>
 *{box-sizing:border-box;scroll-behavior:smooth}
 body{font-family:'Segoe UI',Arial,sans-serif;margin:0;background:#f2f6ff;color:#0a1a33;line-height:1.6}
+/* OLD DARK MODE - INCLUDED */
+body.dark{background:#0a1428;color:#fff}
+body.dark .box{background:#13233f;color:#fff}
+body.dark .box h2{color:#ffde59}
+body.dark nav{background:#0a1428}
+body.dark nav a{color:#ffde59}
+body.dark .spec,body.dark .lesson-box,body.dark .know,body.dark .testimonial,body.dark .viewer,body.dark .paper{background:#1e335a;color:#fff}
+body.dark input,body.dark select,body.dark textarea{background:#1e335a;color:#fff;border-color:#2a4a7a}
+body.dark .motive{background:#2a2a1a;color:#fff}
+body.dark .cert{background:#1e335a;color:#fff}
 button{background:#0057b8;color:#fff;border:none;padding:12px 22px;border-radius:25px;font-size:15px;font-weight:700;cursor:pointer}
 button.secondary{background:#fff;color:#0057b8;border:2px solid #0057b8}
 input,select,textarea{width:100%;padding:12px;margin:8px 0;border-radius:12px;border:2px solid #dbe8ff;font-size:16px}
@@ -63,7 +72,6 @@ footer a{color:#ffde59}
 .check-item{display:flex;gap:10px;align-items:center;background:#f0f6ff;padding:10px;border-radius:12px;margin:8px 0}
 .check-item input{width:auto;margin:0}
 .empty{background:#fff8e1;border:2px dashed #ffc107;padding:18px;border-radius:14px;text-align:center}
-/* ONLY AI ADDED - nothing else */
 .ai-box{background:linear-gradient(135deg,#090b10,#111520);border:2px solid #00f0ff;border-radius:18px;padding:20px;text-align:center;color:#e6edf3;margin:18px auto;max-width:920px}
 .ai-box button{background:linear-gradient(135deg,#00f0ff,#0088ff);color:#000}
 .report-float{position:fixed;bottom:20px;left:20px;z-index:999;background:#EA4335;color:#fff;border:none;padding:14px 18px;border-radius:30px;font-weight:900;font-size:14px}
@@ -75,6 +83,12 @@ footer a{color:#ffde59}
 <div class="topbar">✨ MIZARUS EDUCATIONAL DRIVE • Learn. Grow. Succeed.</div>
 <div class="topbar2">🇿🇼 PROUDLY ZIMBABWEAN • MADE IN ZIMBABWE FOR THE WORLD 🇿🇼</div>
 <header id="home">
+<!-- DARK MODE BUTTON - TOP RIGHT, ALWAYS VISIBLE -->
+<div style="max-width:920px;margin:0 auto 10px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+<a href="mizaru.html" style="color:#fff;text-decoration:none;font-weight:800;font-size:13px;background:rgba(255,255,255,.15);padding:10px 14px;border-radius:20px">👤 About Mizaru</a>
+<button onclick="toggleDark()" style="background:#fff;color:#001f4d;padding:10px 16px;border-radius:20px">🌙 Dark Mode</button>
+<a href="#join" style="color:#fff;text-decoration:none;font-weight:800;font-size:13px;background:rgba(255,255,255,.15);padding:10px 14px;border-radius:20px">✋ Join Free →</a>
+</div>
 <img class="header-logo" src="mizarus-logo.png.jpg" alt="Mizarus Logo">
 <h1>MIZARUS EDUCATIONAL DRIVE</h1>
 <p class="hero-sub"><b>Free coding, past papers & career guidance for students 8-19.</b><br>Learn on your phone. Even offline. Even with no laptop.</p>
@@ -83,7 +97,6 @@ footer a{color:#ffde59}
 <button class="hero-btn" onclick="go('drive')">📚 Start Studying — Free →</button>
 <button class="hero-btn" style="background:#fff;color:#0057b8" onclick="go('join')">Join Community →</button>
 <br><br>
-<!-- ONLY AI ADDED HERE -->
 <button class="hero-btn" style="background:#00f0ff;color:#000" onclick="location.href='mizaru-ai.html'">🤖 Ask MIZARU AI — Free →</button>
 <br><br>
 <span class="badge">📚 8 Courses</span><span class="badge">🎓 8 Careers</span><span class="badge">📄 Papers + Marking Schemes</span><span class="badge">🌍 Fills World Gaps</span>
@@ -93,7 +106,6 @@ footer a{color:#ffde59}
 </nav>
 <main id="main">
 <div class="box center"><div class="section-tag">OUR IMPACT</div><h2>We Are Growing Together 🚀</h2><div class="stat"><b id="realStudents">12</b>Students Joined</div><div class="stat"><b id="realPledges">47</b>Pledges Made</div><div class="stat"><b>3</b>Active Projects</div><p><b>Promise:</b> Every lesson FREE. Every child matters.</p><button onclick="go('drive')">📥 Build My Exam Pack →</button> <button class="secondary" onclick="go('community')">👥 Join Community</button></div>
-<!-- ONLY AI SECTION ADDED - OLD LOOK KEPT -->
 <div class="ai-box"><h2 style="color:#00f0ff">🤖 MIZARU AI — Your Universal Knowledge Engine</h2><p>Ask Maths, Python, Science, History, Law, Business, ZIMSEC. Voice in, voice out. Works offline. No login.</p><button onclick="location.href='mizaru-ai.html'">🚀 Open MIZARU AI — Free →</button></div>
 <div class="box" id="about"><div class="section-tag">ABOUT US</div><h2>About Mizarus 🇿🇼</h2><p><b>Founded:</b> 2026 in Harare by <a href="mizaru.html"><b>Mhondamapango Mizaru</b></a>.</p><p><b>Who We Serve:</b> Children & youth 8-19, in cities + rural areas, in Zimbabwe + the world.</p><p><b>Mission:</b> No child left behind in the digital world.</p><p><b>Vision:</b> Every child can code, choose their career, and feel safe.</p><h3 class="center">🎯 My Motives</h3><div class="motive"><b>1. No Child Left Behind:</b> Knowledge should be free.</div><div class="motive"><b>2. Knowledge Is Power:</b> One child who learns can teach 100.</div><div class="motive"><b>3. To Inspire My Generation:</b> Age does not stop you.</div><div class="motive"><b>4. To Build Zimbabwe's Future:</b> More coders, builders, business owners.</div><div class="motive"><b>5. To Create A Safe Space:</b> Learning should feel safe.</div></div>
 <div class="box" id="drive"><div class="section-tag">STUDY DRIVE</div><h2>📚 Study Drive — Past Papers, Notes & Packs</h2><p class="center">Filter by topic, preview instantly, toggle marking scheme, save offline, download 1 pack.</p><label><b>Filter by Topic:</b></label><select id="topicFilter" onchange="filterPapers()"><option value="all">All Topics</option><option value="maths">Maths — Algebra</option><option value="english">English — Essay</option><option value="science">Science — Biology</option><option value="coding">Coding — Python / HTML</option><option value="business">Business — Entrepreneurship</option></select><input type="text" id="paperSearch" placeholder="🔍 Search paper..." onkeyup="filterPapers()"><p id="driveStatus" class="center" style="font-weight:800">Loading papers...</p><div id="papersList"></div><div id="papersEmpty" class="empty" style="display:none">No papers found. Request it below!</div><h3>🎒 My Exam Pack Builder</h3><p><b>Selected:</b> <span id="packCount">0</span> items</p><button onclick="downloadPack()">📥 Download My Exam Pack</button> <button class="secondary" onclick="clearPack()">Clear Pack</button><p id="packMsg" style="font-weight:800"></p><h3>📶 Save For Offline</h3><button onclick="saveOffline()">💾 Save For Offline</button><p id="offlineMsg" style="font-weight:800"></p></div>
@@ -140,10 +152,13 @@ footer a{color:#ffde59}
 <div class="box center"><div class="section-tag">SUPPORT US</div><h2>💛 Support Real Work</h2><p><b>EcoCash:</b> 0787 556 373 • <b>Email:</b> Mhondamizaru@gmail.com</p><a class="donate-btn" href="mailto:Mhondamizaru@gmail.com?subject=I Want To Support Mizarus">💛 Donate / Support Us</a><a class="wa-btn" href="https://wa.me/263787556373?text=Hi%20Mizarus!%20I%20want%20to%20join">💬 Join WhatsApp →</a><br><br><button onclick="shareMizarus()">📤 Share Mizarus To The World</button><p id="shareResult"></p></div>
 <div class="box center" id="contact"><div class="section-tag">GET IN TOUCH</div><h2>Contact Me 📞</h2><p>Phone: 0787556373<br>Email: Mhondamizaru@gmail.com<br>Harare, Zimbabwe</p><input type="text" id="contactName" placeholder="Your Name"><textarea id="contactMsg" placeholder="Your Message..." rows="3"></textarea><button onclick="sendContact()">Send Message →</button><p id="contactResult"></p></div>
 </main>
-<footer><p>© 2026 Mizarus Educational Drive — Zimbabwe. All Rights Reserved.</p><p><a href="#privacy">Privacy Policy</a> | <a href="#terms">Terms of Use</a> | <a href="#standards">Community Standards</a> | <a href="#drive">Study Drive</a> | <a href="mizaru.html">About Mhondamapango Mizaru</a> | <a href="mizaru-ai.html">MIZARU AI</a></p><p>Designed by Mhondamapango Mizaru • In Partnership with KRDG — Inovatex Technologies • Learn. Grow. Succeed.</p></footer>
+<footer><p>© 2026 Mizarus Educational Drive — Zimbabwe. All Rights Reserved.</p><p><a href="#privacy">Privacy Policy</a> | <a href="#terms">Terms of Use</a> | <a href="#standards">Community Standards</a> | <a href="#drive">Study Drive</a> | <a href="mizaru.html">About Mhondamapango Mizaru</a> | <a href="mizaru-ai.html">MIZARU AI</a></p><p>Designed by Mhondamapango Mizaru • In Partnership with KRDG — Inovatex Technologies • Learn. Grow. Succeed.</p><p><button onclick="toggleDark()" style="background:#fff;color:#001f4d">🌙 Dark Mode / ☀️ Light Mode</button></p></footer>
 <button class="report-float" onclick="openReport()">🚨 Report / Get Help</button>
 <div class="report-modal" id="reportModal"><div class="report-box"><h2 style="text-align:center;color:#EA4335">🚨 Report / Get Help</h2><p class="center"><b>You are NOT in trouble.</b></p><select id="reportType"><option>Someone bullied me</option><option>Someone asked for private photos</option><option>Someone posted bad content</option><option>I feel unsafe</option><option>Other</option></select><textarea id="reportMsg" placeholder="What happened? Shona / Ndebele / English..." rows="3"></textarea><button style="background:#EA4335;width:100%" onclick="sendReport()">Send Report →</button><button style="background:#222;width:100%;margin-top:8px" onclick="closeReport()">Close</button><hr><p class="center"><a href="tel:116" style="background:#EA4335;color:#fff;padding:10px 18px;border-radius:20px;text-decoration:none;font-weight:900;display:inline-block;margin:4px">📞 Childline 116</a><a href="tel:999" style="background:#006400;color:#fff;padding:10px 18px;border-radius:20px;text-decoration:none;font-weight:900;display:inline-block;margin:4px">🚨 999</a></p><p id="reportResult" class="center" style="font-weight:800"></p></div></div>
 <script>
+// DARK MODE - INCLUDED, SAVED
+function toggleDark(){document.body.classList.toggle('dark');try{localStorage.setItem('mizarusDark',document.body.classList.contains('dark'))}catch(e){}}
+try{if(localStorage.getItem('mizarusDark')==='true')document.body.classList.add('dark')}catch(e){}
 function go(id){if(id==='mizaru.html'||id==='mizaru-ai.html'){location.href=id;return}let el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth'})}
 const PAPERS=[{id:1,title:"Maths — Algebra: Solve x + 5 = 12",topic:"maths",board:"ZIMSEC",code:"Maths 4004",paper:"Q: Solve: 1) x+5=12  2) 2x+4=20  3) Factorise x²+5x+6",scheme:"A: 1) x=7  2) x=8  3) (x+2)(x+3)",preview:"Page 1: Algebra basics → Page 2: Equations"},{id:2,title:"English — Essay: My Dream Career",topic:"english",board:"ZIMSEC",code:"English 4025",paper:"Q: Write 250 words: My Dream Career.",scheme:"Content 10, Language 10, Structure 5.",preview:"Page 1: Plan → Page 2: Write"},{id:3,title:"Science — Biology: Human Body",topic:"science",board:"ZIMSEC",code:"Science 5006",paper:"Q: 1) What does heart do? 2) Photosynthesis?",scheme:"A: 1) Pumps blood 2) Sunlight+Water+CO2 → Food+Oxygen",preview:"Page 1: Body → Page 2: Plants"},{id:4,title:"Coding — Python: print(), variables",topic:"coding",board:"Mizarus",code:"PY-101",paper:"Q: print('Hello Zimbabwe!')",scheme:"Check spelling, quotes.",preview:"Page 1: print() → Page 2: Variables"},{id:5,title:"Business — Profit, Budget",topic:"business",board:"Mizarus",code:"BUS-101",paper:"Q: Selling $10, Cost $6. Profit?",scheme:"A: Profit $4.",preview:"Page 1: Profit → Page 2: Budget"},{id:6,title:"Maths — Percentages & Profit",topic:"maths",board:"ZIMSEC",code:"Maths 4004",paper:"Q: 50% of 200?",scheme:"A: 100.",preview:"Page 1: % → Page 2: Profit"}];
 let selectedPack=new Set();
