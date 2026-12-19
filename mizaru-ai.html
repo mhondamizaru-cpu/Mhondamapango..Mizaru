@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MIZARU AI | Universal Knowledge Engine by Mhondamapango Mizaru</title>
+<meta name="description" content="MIZARU AI — Universal Knowledge Engine by Mhondamapango Mizaru. Ask coding, maths, science, history, law, philosophy. Voice in, voice out. Harare, Zimbabwe.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="print.css" media="print">
+<style>
+:root{--bg-dark:#090b10;--bg-panel:#111520;--bg-card:#181e2e;--accent:#00f0ff;--secondary:#8a2be2;--danger:#ff4757;--text-main:#e6edf3;--text-muted:#8b949e;--border:#262f45}
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',system-ui,sans-serif}
+body{background:var(--bg-dark);color:var(--text-main);display:flex;height:100vh;overflow:hidden}
+.sidebar{width:280px;background:var(--bg-panel);border-right:1px solid var(--border);display:flex;flex-direction:column;padding:20px;gap:20px;overflow-y:auto}
+.brand{display:flex;align-items:center;gap:12px}
+.core-orb{width:32px;height:32px;border-radius:50%;background:radial-gradient(circle,var(--accent),var(--secondary));box-shadow:0 0 15px var(--accent);animation:pulse 3s infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.1);box-shadow:0 0 24px var(--accent)}}
+.brand h1{font-size:1.3rem;letter-spacing:2px}.brand span{font-size:.7rem;color:var(--accent);display:block}
+.section-title{font-size:.75rem;text-transform:uppercase;color:var(--text-muted);letter-spacing:1px;margin-bottom:8px}
+.domain-btn{background:var(--bg-card);border:1px solid var(--border);color:var(--text-main);padding:11px 12px;border-radius:8px;text-align:left;cursor:pointer;font-size:.9rem;width:100%;margin-bottom:8px}
+.domain-btn:hover,.domain-btn.active{border-color:var(--accent);background:rgba(0,240,255,.08);box-shadow:0 0 10px rgba(0,240,255,.25)}
+.voice-controls{margin-top:auto;background:var(--bg-card);padding:14px;border-radius:8px;border:1px solid var(--border);display:flex;flex-direction:column;gap:10px}
+.toggle-row{display:flex;justify-content:space-between;align-items:center;font-size:.85rem}
+.main{flex:1;display:flex;flex-direction:column;min-width:0}
+.topbar{padding:16px 24px;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.status-badge{font-size:.8rem;color:var(--accent);background:rgba(0,240,255,.1);padding:4px 10px;border-radius:20px;border:1px solid rgba(0,240,255,.3)}
+.chat-area{flex:1;padding:24px;overflow-y:auto;display:flex;flex-direction:column;gap:18px}
+.message{max-width:800px;padding:16px 20px;border-radius:12px;line-height:1.6;font-size:.95rem;white-space:pre-wrap}
+.msg-ai{background:var(--bg-panel);border:1px solid var(--border);align-self:flex-start;border-left:3px solid var(--accent)}
+.msg-user{background:var(--bg-card);border:1px solid var(--border);align-self:flex-end}
+.msg-meta{font-size:.72rem;color:var(--accent);margin-bottom:6px;text-transform:uppercase;letter-spacing:1px}
+.quick{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.quick button{background:#181e2e;border:1px solid #262f45;color:#e6edf3;padding:8px 12px;border-radius:20px;cursor:pointer;font-size:13px}
+.input-container{padding:16px 20px;border-top:1px solid var(--border);background:var(--bg-panel);display:flex;gap:10px;align-items:center}
+textarea{flex:1;background:var(--bg-dark);border:1px solid var(--border);color:var(--text-main);padding:14px;border-radius:10px;resize:none;height:54px;font-size:.95rem;outline:none}
+textarea:focus{border-color:var(--accent)}
+.icon-btn{background:var(--bg-card);border:1px solid var(--border);color:var(--text-main);height:54px;width:54px;border-radius:10px;cursor:pointer;font-size:1.2rem}
+.icon-btn.recording{background:rgba(255,71,87,.2);border-color:var(--danger);color:var(--danger);animation:pulse 1s infinite}
+.send-btn{background:linear-gradient(135deg,var(--accent),#0088ff);color:#000;font-weight:700;border:none;height:54px;padding:0 22px;border-radius:10px;cursor:pointer}
+@media(max-width:768px){.sidebar{display:none}body{height:100dvh}.chat-area{padding:14px}}
+</style>
+</head>
+<body>
+<aside class="sidebar">
+<div class="brand"><div class="core-orb"></div><div><h1>MIZARU</h1><span>OMNI-KNOWLEDGE AI</span></div></div>
+<div><div class="section-title">Knowledge Domains</div>
+<button class="domain-btn active" data-domain="Universal Synthesis">🌌 Universal Synthesis</button>
+<button class="domain-btn" data-domain="STEM & Quantum Logic">⚛️ STEM & Quantum Logic</button>
+<button class="domain-btn" data-domain="Computer Science & Code">💻 Computer Science & Code</button>
+<button class="domain-btn" data-domain="History, Law & Society">🏛️ History, Law & Society</button>
+<button class="domain-btn" data-domain="Philosophy & Strategy">🧠 Philosophy & Strategy</button>
+<button class="domain-btn" data-domain="Arts, Literature & Language">🎨 Arts & Linguistics</button>
+<button class="domain-btn" data-domain="ZIMSEC Syllabus">🇿🇼 ZIMSEC Syllabus</button>
+</div>
+<div class="voice-controls">
+<div class="section-title">Voice Interface</div>
+<label class="toggle-row"><span>Auto-Speak Replies</span><input type="checkbox" id="voiceOutputToggle" checked></label>
+<button id="stopSpeechBtn" class="domain-btn" style="text-align:center">🔇 Stop Speaking</button>
+<a href="index.html" class="domain-btn" style="text-align:center;text-decoration:none;display:block">🏠 Back to Mizarus →</a>
+<p style="font-size:11px;color:#8b949e">Built by Mhondamapango Mizaru • Harare • Free • Offline Brain • No login</p>
+</div>
+</aside>
+<main class="main">
+<header class="topbar"><strong id="activeDomainTitle">Domain: Universal Synthesis</strong><div class="status-badge" id="statusBadge">SECURE LINK // READY</div></header>
+<div class="chat-area" id="chatArea">
+<div class="message msg-ai"><div class="msg-meta">MIZARU CORE // SYSTEM INITIALIZED</div>Greetings. I am <strong>Mizaru</strong> — your Universal Knowledge Engine.
+
+Ask me anything: Maths, Python, Science, History, Law, Business, ZIMSEC, Career.
+
+🎙️ Click mic to speak. I will speak back.
+<div class="quick">
+<button onclick="askQuick('Teach me Python in 1 minute')">🐍 Teach Python</button>
+<button onclick="askQuick('What is photosynthesis?')">🔬 Photosynthesis</button>
+<button onclick="askQuick('ZIMSEC Maths syllabus Form 3')">🇿🇼 ZIMSEC Maths</button>
+<button onclick="askQuick('How do I start a business with no money in Zimbabwe?')">💼 Business No Money</button>
+</div>
+</div>
+</div>
+<div class="input-container">
+<button class="icon-btn" id="micBtn" title="Speak to Mizaru">🎙️</button>
+<textarea id="userInput" placeholder="Speak or type to Mizaru..."></textarea>
+<button class="send-btn" id="sendBtn">TRANSMIT</button>
+</div>
+</main>
+<script>
+const domainButtons=document.querySelectorAll('.domain-btn[data-domain]');
+const activeDomainTitle=document.getElementById('activeDomainTitle');
+const chatArea=document.getElementById('chatArea');
+const userInput=document.getElementById('userInput');
+const sendBtn=document.getElementById('sendBtn');
+const micBtn=document.getElementById('micBtn');
+const voiceOutputToggle=document.getElementById('voiceOutputToggle');
+const stopSpeechBtn=document.getElementById('stopSpeechBtn');
+const statusBadge=document.getElementById('statusBadge');
+let currentDomain='Universal Synthesis';
+let history=[];
+domainButtons.forEach(btn=>{btn.addEventListener('click',()=>{domainButtons.forEach(b=>b.classList.remove('active'));btn.classList.add('active');currentDomain=btn.dataset.domain;activeDomainTitle.textContent='Domain: '+currentDomain;appendMessage('ai','Domain switched to '+currentDomain+'. Ask me anything in this domain.','MIZARU CORE')})});
+function appendMessage(sender,text,metaText){
+const d=document.createElement('div');d.className='message '+(sender==='user'?'msg-user':'msg-ai');
+if(metaText){const m=document.createElement('div');m.className='msg-meta';m.textContent=metaText;d.appendChild(m)}
+const c=document.createElement('div');c.textContent=text;d.appendChild(c);chatArea.appendChild(d);chatArea.scrollTop=chatArea.scrollHeight;return d;
+}
+function speakText(text){
+if(!voiceOutputToggle.checked||!('speechSynthesis' in window))return;
+window.speechSynthesis.cancel();
+const u=new SpeechSynthesisUtterance(text.replace(/[*#_`]/g,'').slice(0,800));
+u.rate=1.02;u.pitch=0.95;window.speechSynthesis.speak(u);
+}
+stopSpeechBtn.addEventListener('click',()=>{if('speechSynthesis' in window)window.speechSynthesis.cancel()});
+const SpeechRecognition=window.SpeechRecognition||window.webkitSpeechRecognition;
+let recognition=null;
+if(SpeechRecognition){
+recognition=new SpeechRecognition();recognition.lang='en-US';recognition.interimResults=false;recognition.continuous=false;
+recognition.onstart=()=>{micBtn.classList.add('recording');micBtn.textContent='🔴';statusBadge.textContent='🎙️ LISTENING...'};
+recognition.onend=()=>{micBtn.classList.remove('recording');micBtn.textContent='🎙️';statusBadge.textContent='SECURE LINK // READY'};
+recognition.onresult=(e)=>{userInput.value=e.results[0][0].transcript;sendMessage()};
+recognition.onerror=()=>{micBtn.classList.remove('recording');micBtn.textContent='🎙️';statusBadge.textContent='SECURE LINK // READY'};
+}else{micBtn.onclick=()=>alert('Voice not supported in this browser. Type instead — Mizaru still works!')}
+micBtn.addEventListener('click',()=>{if(recognition){try{recognition.start()}catch(e){}}});
+function askQuick(q){userInput.value=q;sendMessage()}
+function getBrainAnswer(q){
+q=q.toLowerCase();
+if(q.includes('hello')||q.includes('hi')||q.includes('mhoro'))return "Hello! I'm Mizaru AI. Ask me Maths, Code, Science, History, Business, or ZIMSEC. What do you want to learn today?";
+if(q.includes('who are you')||q.includes('who is mizaru'))return "I am MIZARU AI, built by Mhondamapango Mizaru in Harare, Zimbabwe — Founder of Mizarus Educational Drive. I teach coding, careers and life skills for free. Learn. Grow. Succeed.";
+if(q.includes('python'))return "PYTHON IN 1 MINUTE:\n\n1. print('Hello Zimbabwe!') — prints text\n2. name = 'Mizaru' — variable stores data\n3. age = 14\n4. if age >= 13:\n     print('Can join Mizarus')\n5. for i in range(3):\n     print(i)\n\nTry it! Python is easy. Want me to give you a quiz?";
+if(q.includes('html')||q.includes('website'))return "WEBSITE IN 1 MINUTE:\n\nHTML = Structure\n<h1>Hello</h1>\nCSS = Style\ncolor: blue;\nJS = Brain\nbutton onclick\n\nBuild: 1) Title 2) Paragraph 3) Button. You already have Mizarus as example!";
+if(q.includes('photosynthesis'))return "PHOTOSYNTHESIS:\nSunlight + Water + Carbon Dioxide → Glucose (food) + Oxygen\n\nPlants use chlorophyll in leaves. This is why trees are life — they make oxygen we breathe. That is why Mizarus plants trees!";
+if(q.includes('algebra')||q.includes('solve')||q.includes('x +'))return "ALGEBRA: To solve x + 5 = 12, do opposite: 12 - 5 = 7, so x = 7.\nRule: What you do to one side, do to the other. Balance is everything.\n\nTry: 2x + 4 = 20 → 2x = 16 → x = 8.";
+if(q.includes('percentage')||q.includes('%'))return "PERCENTAGE = (Part ÷ Whole) × 100\nExample: 50% of 200 = (50÷100)×200 = 100.\nProfit % = (Profit ÷ Cost) × 100.";
+if(q.includes('business')&&q.includes('no money'))return "BUSINESS WITH NO MONEY IN ZIMBABWE:\n1. Skill first: Websites, posters, tutoring, hair, baking\n2. Sell before you buy: Get order + deposit, then buy materials\n3. Use WhatsApp as shop — free\n4. Save 20% of every dollar\n5. Teach 1 friend = your business grows\n\nProblem + People + Solution = Business.";
+if(q.includes('zimsec')||q.includes('syllabus')||q.includes('form 3')||q.includes('form 4'))return "ZIMSEC SYLLABUS — LATEST (2026):\n\nFORM 3-4 CORE:\n• Maths 4004: Algebra, Geometry, Trig, Stats, Vectors\n• English 4025: Composition, Comprehension, Summary\n• Combined Science 5006: Biology, Chemistry, Physics\n• Shona / Ndebele: Mutauro, Literature\n\nO-LEVEL: 5 O-Levels incl Maths + English = Pass to A-Level.\nA-LEVEL: 3 subjects. Want full syllabus for a subject? Ask: 'Maths syllabus' or 'English syllabus'.";
+if(q.includes('maths syllabus'))return "ZIMSEC MATHS 4004 (Form 1-4):\nForm 1: Numbers, Fractions, Algebra basics\nForm 2: Equations, Geometry, Angles, Area\nForm 3: Quadratics, Trig, Statistics, Vectors\nForm 4: Revision + Past Papers + Exam Technique\n\nFormula to remember: Area Rectangle = L×W, Pythagoras a²+b²=c².";
+if(q.includes('english syllabus'))return "ZIMSEC ENGLISH 4025:\nPaper 1: Composition (Essay + Letter)\nPaper 2: Comprehension + Summary + Language\n\nEssay: Intro + 3 Body Paragraphs + Conclusion.\nSummary: Read, pick main points, write in own words, 120 words.";
+if(q.includes('history')||q.includes('great zimbabwe'))return "GREAT ZIMBABWE: Ancient stone city built 1100-1450 AD by Shona people. Zimbabwe means 'House of Stone'. It was a trading centre for gold, ivory. No mortar used — stones fitted perfectly. It is our pride and our name.";
+if(q.includes('law')||q.includes('rights'))return "LAW BASICS — ZIMBABWE:\nConstitution = Supreme law. Every child has right to education, safety, dignity. No one can abuse you. If abused, call Childline 116. That is law, not just advice.";
+if(q.includes('philosophy')||q.includes('meaning')||q.includes('life'))return "PHILOSOPHY — MIZARU WAY:\nKnowledge is power, but character is the engine. Learn to serve, not just to earn. If one child learns, 100 can learn. That is why you are here.";
+if(q.includes('career')||q.includes('job'))return "CAREER GUIDE:\nLove puzzles? → Tech / Coding\nLove money? → Business / Accounting\nLove people? → Teaching / Law / Health\nLove nature? → Agriculture / AgriTech\n\nYear 1: Learn basics. Year 2: 3 projects. Year 3: Mentorship. Year 5: Job or Business. Which one is you?";
+if(q.includes('thank'))return "You are welcome! Keep learning. One lesson a day = 365 lessons a year. You are building your future. Learn. Grow. Succeed. 💛";
+return "In ["+currentDomain+"] — Great question!\n\nHere is how to think about it:\n1. Define it: What exactly is '"+q.slice(0,60)+"'?\n2. Break it: Small parts\n3. Example: Make a Zimbabwe example (Harare, tuckshop, school)\n4. Apply: How would YOU use it?\n\nAsk me more specifically — e.g. 'Teach me Python', 'ZIMSEC Maths syllabus', 'Photosynthesis', 'Business with no money' — and I will give you a full lesson.";
+}
+function sendMessage(){
+let text=userInput.value.trim();if(!text)return;
+appendMessage('user',text,'YOU // '+currentDomain);
+userInput.value='';statusBadge.textContent='🧠 THINKING...';
+history.push(text);
+setTimeout(()=>{
+let ans=getBrainAnswer(text);
+let el=appendMessage('ai',ans,'MIZARU // '+currentDomain);
+speakText(ans);
+statusBadge.textContent='SECURE LINK // READY';
+},500);
+}
+sendBtn.addEventListener('click',sendMessage);
+userInput.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();sendMessage()}});
+</script>
+</body>
+</html>
