@@ -9,39 +9,42 @@
 <meta name="theme-color" content="#001f4d">
 <link rel="icon" href="mizarus-logo.png.jpg">
 <link rel="manifest" href="manifest.json">
+<link rel="canonical" href="https://mhondamizaru-cpu.github.io/Mhondamapango-Mizaru/">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Mhondamapango Mizaru","jobTitle":"Founder, Mizarus Educational Drive","address":{"@type":"PostalAddress","addressLocality":"Harare","addressCountry":"ZW"},"email":"Mhondamizaru@gmail.com","url":"https://mhondamizaru-cpu.github.io/Mhondamapango-Mizaru/"}
+{"@context":"https://schema.org","@type":"Organization","name":"Mizarus Educational Drive","url":"https://mhondamizaru-cpu.github.io/Mhondamapango-Mizaru/","founder":{"@type":"Person","name":"Mhondamapango Mizaru","url":"https://mhondamizaru-cpu.github.io/Mhondamapango-Mizaru/mizaru.html"},"description":"Free coding, careers and life skills for youth in Zimbabwe and the world."}
 </script>
 <style>
 *{box-sizing:border-box;scroll-behavior:smooth}
-:root{--blue:#0057b8;--dark:#001f4d;--gold:#ffc107;--green:#00a651}
 body{font-family:'Segoe UI',Arial,sans-serif;margin:0;background:#f2f6ff;color:#0a1a33;line-height:1.6}
 body.data-saver img{display:none!important}
-body.data-saver .card-img{display:none!important}
-a:focus,button:focus,input:focus,select:focus,textarea:focus{outline:3px solid var(--gold);outline-offset:2px}
+a:focus,button:focus,input:focus,select:focus,textarea:focus{outline:3px solid #ffc107;outline-offset:2px}
 .skip{position:absolute;left:-9999px;top:0;background:#000;color:#fff;padding:10px;z-index:2000}
 .skip:focus{left:10px;top:10px}
-button{background:var(--blue);color:#fff;border:none;padding:12px 22px;border-radius:25px;font-size:15px;font-weight:700;cursor:pointer}
-button.secondary{background:#fff;color:var(--blue);border:2px solid var(--blue)}
+button{background:#0057b8;color:#fff;border:none;padding:12px 22px;border-radius:25px;font-size:15px;font-weight:700;cursor:pointer}
+button.secondary{background:#fff;color:#0057b8;border:2px solid #0057b8}
 input,select,textarea{width:100%;padding:12px;margin:8px 0;border-radius:12px;border:2px solid #dbe8ff;font-size:16px}
 .center{text-align:center}
-.topbar{background:var(--gold);color:#111;padding:8px;text-align:center;font-weight:900;font-size:13px}
+/* ===== NEW HEADER ===== */
+.topbar{background:#ffc107;color:#111;padding:8px;text-align:center;font-weight:900;font-size:13px}
 .topbar2{background:#006400;color:#fff;padding:8px;text-align:center;font-weight:800;font-size:13px}
-header{background:linear-gradient(135deg,#001f4d,#0057b8);color:#fff;padding:32px 16px 40px;text-align:center}
-.header-logo{width:140px;height:140px;border-radius:50%;border:6px solid var(--gold);background:#fff;object-fit:cover}
+header{background:linear-gradient(135deg,#001f4d,#0057b8);color:#fff;padding:28px 16px 42px;text-align:center}
+.header-top{display:flex;justify-content:space-between;align-items:center;max-width:920px;margin:0 auto 14px}
+.header-top a{color:#fff;text-decoration:none;font-weight:800;font-size:13px;background:rgba(255,255,255,.15);padding:8px 14px;border-radius:20px}
+.header-logo{width:140px;height:140px;border-radius:50%;border:6px solid #ffc107;background:#fff;object-fit:cover}
 header h1{font-size:clamp(28px,6vw,44px);margin:12px 0 4px;line-height:1.1}
 .hero-sub{font-size:18px;max-width:720px;margin:10px auto}
+.hero-who{font-size:14px;opacity:.9;max-width:720px;margin:8px auto}
 .badge{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:7px 14px;border-radius:20px;font-size:13px;font-weight:800;margin:4px}
-.age-badge{display:inline-block;background:var(--gold);color:#001f4d;padding:8px 18px;border-radius:20px;font-weight:900}
-.hero-btn{background:var(--gold);color:#001f4d;padding:14px 28px;border-radius:30px;font-size:17px;font-weight:900}
+.age-badge{display:inline-block;background:#ffc107;color:#001f4d;padding:8px 18px;border-radius:20px;font-weight:900}
+.hero-btn{background:#ffc107;color:#001f4d;padding:14px 28px;border-radius:30px;font-size:17px;font-weight:900}
 nav{background:#fff;padding:10px 6px;position:sticky;top:0;z-index:100;text-align:center;box-shadow:0 4px 18px rgba(0,0,0,.08);overflow-x:auto;white-space:nowrap}
 nav a{margin:3px;color:#0057b8;text-decoration:none;font-weight:800;font-size:12px;padding:8px 10px;border-radius:20px;display:inline-block}
-nav a:hover,nav a.active{background:#0057b8;color:#fff}
+nav a:hover{background:#0057b8;color:#fff}
 .box{background:#fff;margin:18px auto;max-width:920px;padding:24px;border-radius:22px;box-shadow:0 12px 30px rgba(0,87,184,.09)}
 .box h2{text-align:center;font-size:26px;color:#003a8c;margin:0 0 10px}
 .section-tag{text-align:center;font-size:11px;letter-spacing:3px;font-weight:900;color:#d99a00}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-@media(max-width:600px){.grid{grid-template-columns:1fr}.box{padding:18px 14px}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.box{padding:18px 14px}.header-top{flex-direction:column;gap:8px}}
 .course{background:linear-gradient(135deg,#003a8c,#0057b8);color:#fff;border-radius:18px;padding:18px;cursor:pointer}
 .career-card{background:linear-gradient(135deg,#ffc107,#ffde59);border-radius:18px;padding:18px;cursor:pointer;text-align:center;color:#001f4d}
 .know-card{background:linear-gradient(135deg,#006400,#00a651);color:#fff;border-radius:18px;padding:18px;cursor:pointer;text-align:center}
@@ -62,8 +65,17 @@ nav a:hover,nav a.active{background:#0057b8;color:#fff}
 .back-btn{background:#222}
 .wa-btn{display:inline-block;background:#25D366;color:#fff;padding:13px 26px;border-radius:25px;text-decoration:none;font-weight:800;margin:5px}
 .donate-btn{display:inline-block;background:linear-gradient(90deg,#ffc107,#ff9a00);color:#001f4d;padding:13px 26px;border-radius:25px;text-decoration:none;font-weight:900;margin:5px}
-footer{background:#001f4d;color:#fff;padding:28px 18px;text-align:center}
-footer a{color:#ffde59}
+/* ===== NEW FOOTER ===== */
+footer{background:#001f4d;color:#fff;padding:0}
+.footer-inner{max-width:920px;margin:0 auto;padding:30px 18px;display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:20px;text-align:left}
+@media(max-width:700px){.footer-inner{grid-template-columns:1fr 1fr}}
+@media(max-width:450px){.footer-inner{grid-template-columns:1fr}}
+.footer-inner h3{color:#ffde59;font-size:16px;margin:0 0 10px}
+.footer-inner a{color:#fff;text-decoration:none;display:block;padding:4px 0;font-size:14px}
+.footer-inner a:hover{color:#ffde59}
+.footer-inner p{font-size:14px;line-height:1.6}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.2);padding:16px;text-align:center;font-size:13px}
+.footer-bottom a{color:#ffde59}
 .verified{display:inline-block;background:#e8f5e9;color:#006400;border:1px solid #00a651;padding:3px 10px;border-radius:20px;font-size:12px;font-weight:800}
 .paper{border:2px solid #dbe8ff;border-radius:16px;padding:14px;margin:12px 0;background:#fff}
 .paper h3{margin:0 0 6px}
@@ -82,28 +94,31 @@ footer a{color:#ffde59}
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
-
 <div class="topbar">✨ MIZARUS EDUCATIONAL DRIVE • Learn. Grow. Succeed.</div>
 <div class="topbar2">🇿🇼 PROUDLY ZIMBABWEAN • MADE IN ZIMBABWE FOR THE WORLD 🇿🇼</div>
 
-<!-- HERO: CLEAR VALUE IN 3 SECONDS -->
+<!-- ===== NEW HEADER: WHAT WE WANT ===== -->
 <header id="home">
+<div class="header-top">
+<a href="mizaru.html">👤 About Mhondamapango Mizaru</a>
+<a href="#join">✋ Join Free →</a>
+</div>
 <img class="header-logo" src="mizarus-logo.png.jpg" alt="Mizarus Educational Drive logo — Mhondamapango Mizaru">
 <h1>MIZARUS EDUCATIONAL DRIVE</h1>
 <p class="hero-sub"><b>Free coding, past papers & career guidance for students 8-19.</b><br>Learn on your phone. Even offline. Even with no laptop.</p>
-<p>Mhondamapango Mizaru — Age 14, Harare, Zimbabwe. Founder, coder, mentor.</p>
+<p class="hero-who">By <b>Mhondamapango Mizaru</b> — Founder, Harare, Zimbabwe • For youth in Zimbabwe + the world • No fees. No account. Just learn.</p>
 <p><span class="age-badge">Age: 14 • Harare, Zimbabwe</span> <span class="badge">✅ Verified • Syllabus-Aligned</span></p>
 <br>
 <button class="hero-btn" onclick="go('drive')">📚 Start Studying — Free →</button>
-<button class="hero-btn" style="background:#fff;color:#0057b8" onclick="go('join')">Join Community →</button>
+<button class="hero-btn" style="background:#fff;color:#0057b8" onclick="go('mizaru.html')">👤 Who is Mizaru?</button>
 <br><br>
-<span class="badge">📚 8 Courses</span><span class="badge">🎓 8 Careers</span><span class="badge">📄 Past Papers + Marking Schemes</span><span class="badge">🌍 Fills World Gaps</span>
+<span class="badge">📚 8 Courses</span><span class="badge">🎓 8 Careers</span><span class="badge">📄 Papers + Marking Schemes</span><span class="badge">🌍 Fills World Gaps</span>
 <br>
-<label style="font-size:13px"><input type="checkbox" id="dataSaver" onchange="toggleDataSaver()" style="width:auto"> 📉 Data-Saver Mode — Hide images, load text-only, save bundles</label>
+<label style="font-size:13px"><input type="checkbox" id="dataSaver" onchange="toggleDataSaver()" style="width:auto"> 📉 Data-Saver Mode — Hide images, text-only, save data</label>
 </header>
 
 <nav aria-label="Main navigation">
-<a href="#home">Home</a><a href="#drive">Study Drive</a><a href="#community">Community</a><a href="#gaps">World Gaps</a><a href="#knowledge">Knowledge</a><a href="#economics">Economics</a><a href="#courses">Courses</a><a href="#career">Career</a><a href="#projects">Projects</a><a href="#issues">Issues</a><a href="#quiz">Quiz</a><a href="#join">Join</a><a href="#abuse">Safety</a><a href="#partners">Partners</a><a href="#standards">Standards</a><a href="#privacy">Privacy</a><a href="#terms">Terms</a><a href="#contact">Contact</a>
+<a href="#home">Home</a><a href="mizaru.html">About Mizaru</a><a href="#drive">Study Drive</a><a href="#community">Community</a><a href="#gaps">World Gaps</a><a href="#knowledge">Knowledge</a><a href="#economics">Economics</a><a href="#courses">Courses</a><a href="#career">Career</a><a href="#projects">Projects</a><a href="#issues">Issues</a><a href="#quiz">Quiz</a><a href="#join">Join</a><a href="#abuse">Safety</a><a href="#partners">Partners</a><a href="#standards">Standards</a><a href="#privacy">Privacy</a><a href="#terms">Terms</a><a href="#contact">Contact</a>
 </nav>
 
 <main id="main">
@@ -117,7 +132,7 @@ footer a{color:#ffde59}
 
 <div class="box" id="about">
 <div class="section-tag">ABOUT US</div><h2>About Mizarus 🇿🇼</h2>
-<p><b>Founded:</b> 2026 in Harare by Mhondamapango Mizaru.</p>
+<p><b>Founded:</b> 2026 in Harare by <a href="mizaru.html"><b>Mhondamapango Mizaru</b></a>.</p>
 <p><b>Who We Serve:</b> Children & youth 8-19, in cities + rural areas, in Zimbabwe + the world.</p>
 <p><b>Mission:</b> No child left behind in the digital world.</p>
 <p><b>Vision:</b> Every child can code, choose their career, and feel safe.</p>
@@ -129,90 +144,51 @@ footer a{color:#ffde59}
 <div class="motive"><b>5. To Create A Safe Space:</b> Learning should feel safe.</div>
 </div>
 
-<!-- STUDY DRIVE -->
 <div class="box" id="drive">
-<div class="section-tag">STUDY DRIVE • ACTIVE STUDY TOOL</div>
-<h2>📚 Study Drive — Past Papers, Notes & Packs</h2>
-<p class="center">Don't hunt folders. Filter by topic, preview instantly, toggle marking scheme, save offline, download 1 pack.</p>
-
-<label for="topicFilter"><b>Filter by Topic / Subject:</b></label>
-<select id="topicFilter" onchange="filterPapers()" aria-label="Filter papers by topic">
-<option value="all">All Topics</option><option value="maths">Maths — Algebra</option><option value="english">English — Essay</option><option value="science">Science — Biology</option><option value="coding">Coding — Python / HTML</option><option value="business">Business — Entrepreneurship</option>
-</select>
-<input type="text" id="paperSearch" placeholder="🔍 Search paper... e.g. Algebra, Python, Essay" onkeyup="filterPapers()" aria-label="Search papers">
+<div class="section-tag">STUDY DRIVE • ACTIVE STUDY TOOL</div><h2>📚 Study Drive — Past Papers, Notes & Packs</h2>
+<p class="center">Filter by topic, preview instantly, toggle marking scheme, save offline, download 1 pack.</p>
+<label><b>Filter by Topic:</b></label>
+<select id="topicFilter" onchange="filterPapers()" aria-label="Filter papers by topic"><option value="all">All Topics</option><option value="maths">Maths — Algebra</option><option value="english">English — Essay</option><option value="science">Science — Biology</option><option value="coding">Coding — Python / HTML</option><option value="business">Business — Entrepreneurship</option></select>
+<input type="text" id="paperSearch" placeholder="🔍 Search paper... e.g. Algebra, Python" onkeyup="filterPapers()" aria-label="Search papers">
 <p id="driveStatus" class="center loading" role="status">Loading papers...</p>
 <div id="papersList"></div>
-<div id="papersEmpty" class="empty" style="display:none">No papers found for that topic. <br>👇 Request it below in Missing Resources — we will upload it next!</div>
-
-<h3>🎒 My Exam Pack Builder</h3>
-<p>Tick papers above, then download them as ONE pack. Saves data + time.</p>
-<p><b>Selected:</b> <span id="packCount">0</span> items</p>
-<button onclick="downloadPack()">📥 Download My Exam Pack</button>
-<button class="secondary" onclick="clearPack()">Clear Pack</button>
-<p id="packMsg" style="font-weight:800"></p>
-
-<h3>📶 Save For Offline</h3>
-<p>On Wi-Fi? Tap Save. Read later with no data, no hunting downloads.</p>
-<button onclick="saveOffline()">💾 Save This Page For Offline</button>
-<p id="offlineMsg" style="font-weight:800"></p>
-<p style="font-size:13px">Offline uses your browser storage (PWA / Service Worker ready). See <code>sw.js</code> + <code>manifest.json</code> below.</p>
+<div id="papersEmpty" class="empty" style="display:none">No papers found. 👇 Request it below in Missing Resources!</div>
+<h3>🎒 My Exam Pack Builder</h3><p><b>Selected:</b> <span id="packCount">0</span> items</p>
+<button onclick="downloadPack()">📥 Download My Exam Pack</button><button class="secondary" onclick="clearPack()">Clear Pack</button><p id="packMsg" style="font-weight:800"></p>
+<h3>📶 Save For Offline</h3><button onclick="saveOffline()">💾 Save This Page For Offline</button><p id="offlineMsg" style="font-weight:800"></p>
 </div>
 
-<!-- COMMUNITY -->
 <div class="box" id="community">
 <div class="section-tag">1. COMMUNITY • YOU ARE NOT ALONE</div><h2>👥 Mizarus Community</h2>
 <p class="center">Learn together. Grow together. Help each other.</p>
 <div class="center"><div class="stat"><b id="communityCount">128</b>Members</div><div class="stat"><b>10</b>Provinces</div><div class="stat"><b>3</b>Countries</div></div>
-<input type="text" id="commName" placeholder="Your Name — City">
-<textarea id="commMsg" placeholder="Say hi! e.g. Hi, I'm Tariro from Harare, I'm learning Python!" rows="2"></textarea>
-<button onclick="postCommunity()">Post To Wall →</button>
-<div id="communityWall">
-<div class="testimonial"><b>👋 Mhondamapango Mizaru — Harare</b><p>"Welcome! Introduce yourself. No one is left behind here."</p></div>
-<div class="testimonial"><b>👋 Tariro — Harare</b><p>"Hi! I just built my first website! Who wants to see it?"</p></div>
-</div>
-<h3 class="center">🎯 Groups</h3>
-<div class="grid">
-<div class="spec"><b>💻 Coders</b><br><button onclick="joinCommunity('Coders Group')">Join Coders →</button></div>
-<div class="spec"><b>👧 Girls Can Code</b><br><button onclick="joinCommunity('Girls Can Code')">Join Girls →</button></div>
-<div class="spec"><b>💼 Business Club</b><br><button onclick="joinCommunity('Business Club')">Join Business →</button></div>
-<div class="spec"><b>📚 Study Buddies</b><br><button onclick="joinCommunity('Study Buddies')">Join Study →</button></div>
-</div>
+<input type="text" id="commName" placeholder="Your Name — City"><textarea id="commMsg" placeholder="Say hi! e.g. Hi, I'm Tariro from Harare, I'm learning Python!" rows="2"></textarea><button onclick="postCommunity()">Post To Wall →</button>
+<div id="communityWall"><div class="testimonial"><b>👋 Mhondamapango Mizaru — Harare</b><p>"Welcome! Introduce yourself. No one is left behind here."</p></div><div class="testimonial"><b>👋 Tariro — Harare</b><p>"Hi! I just built my first website!"</p></div></div>
+<h3 class="center">🎯 Groups</h3><div class="grid"><div class="spec"><b>💻 Coders</b><br><button onclick="joinCommunity('Coders Group')">Join Coders →</button></div><div class="spec"><b>👧 Girls Can Code</b><br><button onclick="joinCommunity('Girls Can Code')">Join Girls →</button></div><div class="spec"><b>💼 Business Club</b><br><button onclick="joinCommunity('Business Club')">Join Business →</button></div><div class="spec"><b>📚 Study Buddies</b><br><button onclick="joinCommunity('Study Buddies')">Join Study →</button></div></div>
 <div class="center" style="margin-top:12px"><a class="wa-btn" href="https://wa.me/263787556373?text=Hi%20Mizarus!%20I%20want%20to%20join%20the%20Community">💬 Join WhatsApp Community →</a><p id="communityMsg" style="font-weight:800"></p><p><a href="#standards" style="font-weight:900">📜 Read Community Standards →</a></p></div>
-
-<h3>📝 Missing-Resource Request Board</h3>
-<p class="center">Can't find a paper? Request it. Others vote. We upload most-voted first.</p>
-<input type="text" id="reqTitle" placeholder="What do you need? e.g. Grade 7 Maths 2023 Paper 1">
-<button onclick="addRequest()">Request Resource →</button>
-<div id="requestList">
-<div class="spec"><b>Maths — Algebra Past Questions</b> — <span id="vote1">12</span> votes <button onclick="voteReq('vote1')">👍 Vote</button> <span class="verified">✅ Verified • ZIMSEC Aligned</span></div>
-<div class="spec"><b>English — Essay Notes</b> — <span id="vote2">8</span> votes <button onclick="voteReq('vote2')">👍 Vote</button> <span class="verified">✅ Verified • Syllabus-Aligned</span></div>
-</div>
-<p id="reqMsg" style="font-weight:800"></p>
-
-<h3>✅ My Syllabus Progress — Saved In Browser</h3>
-<p class="center">Tick what you've studied. No account needed. Saved on your phone.</p>
-<div id="progressChecklist"></div>
-<div class="progress-bar"><div class="progress-fill" id="syllabusFill">0%</div></div>
-<p id="syllabusText" class="center"><b>0 / 6 Topics Done</b></p>
+<h3>📝 Missing-Resource Request Board</h3><p class="center">Can't find a paper? Request it. Others vote. We upload most-voted first.</p>
+<input type="text" id="reqTitle" placeholder="What do you need? e.g. Grade 7 Maths 2023 Paper 1"><button onclick="addRequest()">Request Resource →</button>
+<div id="requestList"><div class="spec"><b>Maths — Algebra Past Questions</b> — <span id="vote1">12</span> votes <button onclick="voteReq('vote1')">👍 Vote</button> <span class="verified">✅ Verified • ZIMSEC Aligned</span></div><div class="spec"><b>English — Essay Notes</b> — <span id="vote2">8</span> votes <button onclick="voteReq('vote2')">👍 Vote</button> <span class="verified">✅ Verified</span></div></div><p id="reqMsg" style="font-weight:800"></p>
+<h3>✅ My Syllabus Progress — Saved In Browser</h3><div id="progressChecklist"></div><div class="progress-bar"><div class="progress-fill" id="syllabusFill">0%</div></div><p id="syllabusText" class="center"><b>0 / 6 Topics Done</b></p>
 </div>
 
 <div class="box" id="gaps">
-<div class="section-tag">WE FILL THE GAPS THE WORLD IS FACING</div><h2>🌍 The World Has Gaps. Mizarus Fills Them.</h2>
-<div class="spec"><b>🌐 GAP 1: DIGITAL DIVIDE</b><br>2.6B people offline. <b>Fix:</b> Lessons work on ANY phone. Even on paper.</div>
-<div class="spec"><b>📚 GAP 2: EDUCATION GAP</b><br>250M kids out of school. <b>Fix:</b> FREE Knowledge Hub.</div>
-<div class="spec"><b>😕 GAP 3: CAREER CONFUSION</b><br><b>Fix:</b> 8 Career Pages + Quiz + 5-Year Plan.</div>
+<div class="section-tag">WE FILL THE GAPS</div><h2>🌍 The World Has Gaps. Mizarus Fills Them.</h2>
+<div class="spec"><b>🌐 GAP 1: DIGITAL DIVIDE</b><br>2.6B offline. <b>Fix:</b> Lessons work on ANY phone.</div>
+<div class="spec"><b>📚 GAP 2: EDUCATION GAP</b><br>250M out of school. <b>Fix:</b> FREE Knowledge Hub.</div>
+<div class="spec"><b>😕 GAP 3: CAREER CONFUSION</b><br><b>Fix:</b> 8 Career Pages + Quiz.</div>
 <div class="spec"><b>👧 GAP 4: GIRLS LEFT OUT OF TECH</b><br><b>Fix:</b> GIRLS CAN CODE.</div>
 <div class="spec"><b>🌱 GAP 5: CLIMATE</b><br><b>Fix:</b> Clean Harare + Plant 50 Trees.</div>
-<div class="spec"><b>💼 GAP 6: YOUTH UNEMPLOYMENT</b><br><b>Fix:</b> Entrepreneurship + Business Ideas.</div>
-<div class="spec"><b>💛 GAP 7: SAFETY + MENTAL HEALTH</b><br><b>Fix:</b> Safe Space + Childline 116.</div>
-<div class="spec" style="background:#001f4d;color:#fff;border-left-color:#ffc107"><b>🎯 MISSION 2030:</b> 10,000 kids code FREE • 1,000 girls coders • 100 clubs • 10,000 trees • 1,000 businesses • 0 left behind</div>
+<div class="spec"><b>💼 GAP 6: YOUTH UNEMPLOYMENT</b><br><b>Fix:</b> Entrepreneurship.</div>
+<div class="spec"><b>💛 GAP 7: SAFETY</b><br><b>Fix:</b> Safe Space + Childline 116.</div>
+<div class="spec" style="background:#001f4d;color:#fff"><b>🎯 MISSION 2030:</b> 10,000 kids code FREE • 1,000 girls coders • 100 clubs • 10,000 trees • 1,000 businesses • 0 left behind</div>
 </div>
 
 <div class="box" id="knowledge">
 <div class="section-tag">KNOWLEDGE HUB</div><h2>🧠 Knowledge Hub</h2>
 <div class="grid">
 <div class="know-card" onclick="openKnow('coding')"><h3>💻 Coding Dictionary</h3><p>25 Terms →</p></div>
-<div class="know-card" onclick="openKnow('maths')"><h3>🧮 Maths Formulas</h3><p>Area, Profit, % →</p></div>
+<div class="know-card" onclick="openKnow('maths')"><h3>🧮 Maths Formulas</h3><p>Area, Profit →</p></div>
 <div class="know-card" onclick="openKnow('english')"><h3>✍️ English + Essay</h3><p>Tenses →</p></div>
 <div class="know-card" onclick="openKnow('science')"><h3>🔬 Science</h3><p>Body, Plants →</p></div>
 <div class="know-card" onclick="openKnow('zim')"><h3>🇿🇼 Zimbabwe</h3><p>10 Provinces →</p></div>
@@ -223,31 +199,27 @@ footer a{color:#ffde59}
 <div class="know-card" onclick="openKnow('facts')"><h3>✨ Daily Facts</h3><p>30 Facts →</p></div>
 </div>
 </div>
-<div class="box know-page" id="know-coding"><button class="back-btn" onclick="closeKnow()">← Back</button><h2>💻 Coding Dictionary</h2><div class="know"><b>Algorithm:</b> Step-by-step instructions. <b>Variable:</b> Box that stores info. <b>HTML:</b> Structure. <b>CSS:</b> Style. <b>Python:</b> Easy language for AI.</div><button onclick="closeKnow()">← Back</button></div>
+<div class="box know-page" id="know-coding"><button class="back-btn" onclick="closeKnow()">← Back</button><h2>💻 Coding Dictionary</h2><div class="know"><b>Algorithm:</b> Step-by-step. <b>Variable:</b> Box that stores info. <b>HTML:</b> Structure. <b>CSS:</b> Style. <b>Python:</b> Easy language for AI.</div><button onclick="closeKnow()">← Back</button></div>
 <div class="box know-page" id="know-maths"><button class="back-btn" onclick="closeKnow()">← Back</button><h2>🧮 Maths</h2><div class="know">Area Rectangle = L × W<br>Profit = Selling − Cost<br>Percentage = (Part ÷ Whole) × 100</div><button onclick="closeKnow()">← Back</button></div>
 <div class="box know-page" id="know-english"><button class="back-btn" onclick="closeKnow()">← Back</button><h2>✍️ English</h2><div class="know">Present: I learn. Past: I learned. Future: I will learn.<br>Essay: Intro + Body + Conclusion.</div><button onclick="closeKnow()">← Back</button></div>
-<div class="box know-page" id="know-science"><button class="back-btn" onclick="closeKnow()">← Back</button><h2>🔬 Science</h2><div class="know">Heart pumps blood. Photosynthesis = sunlight + water + CO₂ → food + oxygen. Water = H₂O.</div><button onclick="closeKnow()">← Back</button></div>
+<div class="box know-page" id="know-science"><button class="back-btn" onclick="closeKnow()">← Back</button><h2>🔬 Science</h2><div class="know">Heart pumps blood. Photosynthesis = sunlight + water + CO₂ → food + oxygen.</div><button onclick="closeKnow()">← Back</button></div>
 <div class="box know-page" id="know-zim"><button class="back-btn" onclick="closeKnow()">← Back</button><h2>🇿🇼 Zimbabwe</h2><div class="know">10 Provinces: Harare, Bulawayo, Manicaland, Mash Central, Mash East, Mash West, Masvingo, Mat North, Mat South, Midlands. Capital: Harare. 16 languages.</div><button onclick="closeKnow()">← Back</button></div>
-<div class="box know-page" id="know-money"><button class="back-btn" onclick="closeKnow()">← Back</button><h2>💰 Money</h2><div class="know">Budget: Income − Expenses = Savings. 50/30/20: Needs / Wants / Savings. VAT = 15%.</div><button onclick="closeKnow()">← Back</button></div>
-<div class="box know-page" id="know-life"><button class="back-btn" onclick="closeKnow()">← Back</button><h2>💡 Life Skills</h2><div class="know">Confidence: Stand tall, prepare, practice. Health: Water, vegetables, exercise, sleep 8hrs. SMART Goals.</div><button onclick="closeKnow()">← Back</button></div>
+<div class="box know-page" id="know-money"><button class="back-btn" onclick="closeKnow()">← Back</button><h2>💰 Money</h2><div class="know">Budget: Income − Expenses = Savings. 50/30/20. VAT = 15%.</div><button onclick="closeKnow()">← Back</button></div>
+<div class="box know-page" id="know-life"><button class="back-btn" onclick="closeKnow()">← Back</button><h2>💡 Life Skills</h2><div class="know">Confidence: Stand tall, prepare, practice. Health: Water, vegetables, exercise, sleep 8hrs.</div><button onclick="closeKnow()">← Back</button></div>
 <div class="box know-page" id="know-safety"><button class="back-btn" onclick="closeKnow()">← Back</button><h2>🛡️ Internet Safety</h2><div class="know">Strong password: 12+ chars. Never share. Scam: "You won $1000, send EcoCash" = SCAM.</div><button onclick="closeKnow()">← Back</button></div>
 <div class="box know-page" id="know-practice"><button class="back-btn" onclick="closeKnow()">← Back</button><h2>🎯 Practice</h2><div class="know">25+37=62, 12×8=96, 50% of 200=100. Past of go = went. Capital = Harare.</div><button onclick="closeKnow()">← Back</button></div>
 <div class="box know-page" id="know-facts"><button class="back-btn" onclick="closeKnow()">← Back</button><h2>✨ Facts</h2><div class="know">Brain ~86B neurons. Zimbabwe 16 languages. Honey never expires. First programmer Ada Lovelace. You chose to learn — that's power!</div><button onclick="closeKnow()">← Back</button></div>
 
 <div class="box" id="economics">
 <div class="section-tag">REAL ECONOMICS</div><h2>📊 Why Zimbabwe Needs Mizarus</h2>
-<div class="spec"><b>1. Dependency Rate</b> = (Kids + Old) ÷ Workers × 100 — <b>Example:</b> 80% <br><b>Fix:</b> Teach skills → youth become workers.</div>
+<div class="spec"><b>1. Dependency Rate</b> = (Kids + Old) ÷ Workers × 100 — <b>Fix:</b> Teach skills → youth become workers.</div>
 <input type="number" id="depKids" placeholder="Kids + old (e.g. 80)"><input type="number" id="depWorkers" placeholder="Workers (e.g. 100)"><button onclick="calcDependency()">Calculate →</button><p id="depResult" style="font-weight:900"></p>
-<div class="spec"><b>2. Unemployment Rate</b> = Want job but can't find ÷ Can work × 100 — <b>Example:</b> 20% <br><b>Fix:</b> Skill = Job / Business.</div>
+<div class="spec"><b>2. Unemployment Rate</b> = Want job but can't find ÷ Can work × 100 — <b>Fix:</b> Skill = Job / Business.</div>
 <input type="number" id="unempWant" placeholder="Want job (e.g. 20)"><input type="number" id="unempTotal" placeholder="Can work (e.g. 100)"><button onclick="calcUnemp()">Calculate →</button><p id="unempResult" style="font-weight:900"></p>
-<div class="spec"><b>3. Literacy Rate</b> = Can read/write ÷ All × 100 — Zimbabwe ~90% — We are SMART. <b>Fix:</b> Reading → Coding.</div>
+<div class="spec"><b>3. Literacy Rate</b> = Can read/write ÷ All × 100 — Zimbabwe ~90% — We are SMART.</div>
 <input type="number" id="litCan" placeholder="Can read (e.g. 90)"><input type="number" id="litTotal" placeholder="All (e.g. 100)"><button onclick="calcLit()">Calculate →</button><p id="litResult" style="font-weight:900"></p>
 <div class="spec"><b>4. Poverty Rate</b> = Below poverty line ÷ All × 100 — <b>Fix:</b> 1 skill lifts a family.</div>
 <input type="number" id="povPoor" placeholder="In poverty (e.g. 40)"><input type="number" id="povTotal" placeholder="All (e.g. 100)"><button onclick="calcPov()">Calculate →</button><p id="povResult" style="font-weight:900"></p>
-<h3 class="center">🏆 Economics Quiz</h3>
-<p><b>1. 100 workers support 80 = ?</b><br><button onclick="quizEco(1,true)">80% ✅</button> <button onclick="quizEco(1,false)">20% ❌</button></p>
-<p><b>2. 100 can work, 20 can't find = ?</b><br><button onclick="quizEco(2,true)">20% ✅</button> <button onclick="quizEco(2,false)">80% ❌</button></p>
-<p class="center"><b>Score: <span id="ecoScore">0 / 2</span></b></p>
 </div>
 
 <div class="box" id="courses">
@@ -331,18 +303,14 @@ footer a{color:#ffde59}
 
 <div class="box" id="pledge">
 <div class="section-tag">PLEDGE WALL</div><h2>✋ I Pledge To Learn & Teach</h2>
-<input type="text" id="pledgeName" placeholder="Your Name — City — Country">
-<textarea id="pledgeText" placeholder="I pledge to..." rows="2"></textarea>
-<button onclick="addPledge()">Make My Pledge →</button>
+<input type="text" id="pledgeName" placeholder="Your Name — City — Country"><textarea id="pledgeText" placeholder="I pledge to..." rows="2"></textarea><button onclick="addPledge()">Make My Pledge →</button>
 <div id="pledgeList"><div class="testimonial"><b>✋ Mhondamapango Mizaru — Harare</b><p>"I pledge to teach every child that knowledge is power. No child left behind."</p></div></div>
 </div>
 
 <div class="box" id="join">
 <div class="section-tag">JOIN US</div><h2>📝 Join Mizarus — FREE</h2>
-<p class="center"><b>CTA:</b> Join in 30 seconds → Get certificate → Join WhatsApp.</p>
-<input type="text" id="joinName" placeholder="Your Full Name *">
-<input type="number" id="joinAge" placeholder="Your Age">
-<input type="text" id="joinSchool" placeholder="Your School">
+<p class="center"><b>Join in 30 seconds → Get certificate → Join WhatsApp.</b></p>
+<input type="text" id="joinName" placeholder="Your Full Name *"><input type="number" id="joinAge" placeholder="Your Age"><input type="text" id="joinSchool" placeholder="Your School">
 <select id="joinInterest"><option>Computer Basics</option><option>Python Programming</option><option>How To Create Websites</option><option>AI Basics</option><option>Entrepreneurship</option><option>Career Guidance</option><option>Knowledge Hub</option></select>
 <button onclick="joinNow()">Join Now & Get Certificate →</button>
 <div class="cert" id="certBox"><p>🏆 CERTIFICATE 🏆</p><h3>MIZARUS EDUCATIONAL DRIVE</h3><p>This certifies that</p><h2 id="certName">Your Name</h2><p>Has joined Mizarus and completed</p><p><b id="certCourse">Course</b></p><p>Learn. Grow. Succeed. • Harare, Zimbabwe • 2026</p><p><i>Signed: Mhondamapango Mizaru, Founder</i></p><button onclick="window.print()">🖨️ Print Certificate</button></div>
@@ -372,8 +340,7 @@ footer a{color:#ffde59}
 <div class="box" id="privacy">
 <div class="section-tag">LEGAL</div><h2>🔒 Privacy Policy</h2>
 <p class="center"><b>We do NOT sell data. We do NOT track you. We do NOT ask for password.</b></p>
-<div class="spec"><b>Collect:</b> Only what you type — first name, city, posts. <b>Don't collect:</b> Passwords, location, address. <b>Storage:</b> Only on YOUR phone (browser). <b>Kids:</b> Ask parent before sharing name. <b>Delete:</b> WhatsApp 0787556373 — "Delete my post".</div>
-<p class="center">Contact: Mhondamizaru@gmail.com • 0787556373</p>
+<div class="spec"><b>Collect:</b> Only what you type — first name, city, posts. <b>Don't collect:</b> Passwords, location, address. <b>Storage:</b> Only on YOUR phone. <b>Kids:</b> Ask parent before sharing name. <b>Delete:</b> WhatsApp 0787556373 — "Delete my post".</div>
 </div>
 
 <div class="box" id="terms">
@@ -397,11 +364,47 @@ footer a{color:#ffde59}
 </div>
 </main>
 
+<!-- ===== NEW FOOTER: WHAT WE WANT ===== -->
 <footer>
-<p>© 2026 Mizarus Educational Drive — Zimbabwe. All Rights Reserved.</p>
-<p><a href="#privacy">Privacy Policy</a> | <a href="#terms">Terms of Use</a> | <a href="#standards">Community Standards</a> | <a href="#drive">Study Drive</a></p>
-<p>Designed by Mhondamapango Mizaru • In Partnership with KRDG — Inovatex Technologies • Learn. Grow. Succeed.</p>
-<p style="font-size:12px">🔒 HTTPS Secure • No tracking • Made for mobile-first • If link broken, use Report button.</p>
+<div class="footer-inner">
+<div>
+<h3>MIZARUS EDUCATIONAL DRIVE</h3>
+<p><b>Learn. Grow. Succeed.</b><br>Free coding, past papers & career guidance for youth 8-19 in Zimbabwe + the world.<br><br><b>Founder:</b> <a href="mizaru.html" style="display:inline;color:#ffde59">Mhondamapango Mizaru</a><br>Harare, Zimbabwe</p>
+<p><span class="badge">✅ Verified • Syllabus-Aligned</span></p>
+</div>
+<div>
+<h3>LEARN</h3>
+<a href="#drive">📚 Study Drive</a>
+<a href="#courses">💻 8 Courses</a>
+<a href="#career">🎓 Career Guidance</a>
+<a href="#knowledge">🧠 Knowledge Hub</a>
+<a href="#economics">📊 Economics</a>
+<a href="#quiz">🎯 Career Quiz</a>
+</div>
+<div>
+<h3>COMMUNITY</h3>
+<a href="#community">👥 Community</a>
+<a href="#projects">🚀 Projects</a>
+<a href="#issues">🛠️ Issues</a>
+<a href="#pledge">✋ Pledge Wall</a>
+<a href="#join">📝 Join Free</a>
+<a href="#abuse">🛡️ Safety / Report</a>
+</div>
+<div>
+<h3>ABOUT + LEGAL</h3>
+<a href="mizaru.html">👤 About Mhondamapango Mizaru</a>
+<a href="#partners">🤝 Partners — KRDG / Inovatex</a>
+<a href="#standards">📜 Community Standards</a>
+<a href="#privacy">🔒 Privacy Policy</a>
+<a href="#terms">📜 Terms of Use</a>
+<a href="#contact">📞 Contact</a>
+</div>
+</div>
+<div class="footer-bottom">
+<p>© 2026 <b>Mizarus Educational Drive</b> — Zimbabwe. All Rights Reserved. | Designed by <a href="mizaru.html">Mhondamapango Mizaru</a> • In Partnership with KRDG — Inovatex Technologies</p>
+<p>📞 0787556373 • ✉️ Mhondamizaru@gmail.com • Harare, Zimbabwe • <a href="https://wa.me/263787556373">WhatsApp</a></p>
+<p style="font-size:12px">🔒 HTTPS Secure • No tracking • Mobile-first • PWA Offline Ready • If a link is broken, use the red Report button.</p>
+</div>
 </footer>
 
 <button class="report-float" onclick="openReport()" aria-label="Report or get help">🚨 Report / Get Help</button>
@@ -419,110 +422,59 @@ footer a{color:#ffde59}
 </div>
 
 <script>
-// --- Helpers ---
-function go(id){let el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth'});else alert("Section not found. Use Report button.");}
+function go(id){if(id==='mizaru.html'){location.href='mizaru.html';return}let el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth'});else alert("Section not found.");}
 function toggleDataSaver(){document.body.classList.toggle('data-saver',document.getElementById('dataSaver').checked);try{localStorage.setItem('mizarusDataSaver',document.getElementById('dataSaver').checked)}catch(e){}}
 try{if(localStorage.getItem('mizarusDataSaver')==='true'){document.getElementById('dataSaver').checked=true;document.body.classList.add('data-saver')}}catch(e){}
-
-// --- STUDY DRIVE DATA ---
 const PAPERS=[
-{id:1,title:"Maths — Algebra: Solve x + 5 = 12, 2x = 20, Past Questions",topic:"maths",board:"ZIMSEC",code:"Maths 4004",paper:"Q: Solve: 1) x+5=12  2) 2x+4=20  3) Factorise x²+5x+6",scheme:"A: 1) x=7  2) x=8  3) (x+2)(x+3) — Show working for full marks.",preview:"Page 1: Algebra basics → Page 2: Equations → Page 3: Factorising"},
-{id:2,title:"English — Essay: My Dream Career",topic:"english",board:"ZIMSEC",code:"English 4025",paper:"Q: Write 250 words: My Dream Career. Use Intro + 3 points + Conclusion.",scheme:"Marking: Content 10, Language 10, Structure 5. Check spelling, paragraphs.",preview:"Page 1: Plan essay → Page 2: Write → Page 3: Check"},
-{id:3,title:"Science — Biology: Human Body + Plants",topic:"science",board:"ZIMSEC",code:"Science 5006",paper:"Q: 1) What does heart do? 2) Photosynthesis equation? 3) Label plant.",scheme:"A: 1) Pumps blood 2) Sunlight+Water+CO2 → Food+Oxygen 3) Roots, Stem, Leaves.",preview:"Page 1: Body → Page 2: Plants"},
-{id:4,title:"Coding — Python: print(), variables, if/else",topic:"coding",board:"Mizarus",code:"PY-101",paper:"Q: Write code: 1) print('Hello Zimbabwe!') 2) name='Mizaru' 3) if age>=13: print('Can join')",scheme:"A: Check exact spelling, quotes, indentation. Run it!",preview:"Page 1: print() → Page 2: Variables → Page 3: If/Else"},
+{id:1,title:"Maths — Algebra: Solve x + 5 = 12, 2x = 20",topic:"maths",board:"ZIMSEC",code:"Maths 4004",paper:"Q: Solve: 1) x+5=12  2) 2x+4=20  3) Factorise x²+5x+6",scheme:"A: 1) x=7  2) x=8  3) (x+2)(x+3)",preview:"Page 1: Algebra basics → Page 2: Equations → Page 3: Factorising"},
+{id:2,title:"English — Essay: My Dream Career",topic:"english",board:"ZIMSEC",code:"English 4025",paper:"Q: Write 250 words: My Dream Career. Intro + 3 points + Conclusion.",scheme:"Marking: Content 10, Language 10, Structure 5.",preview:"Page 1: Plan → Page 2: Write → Page 3: Check"},
+{id:3,title:"Science — Biology: Human Body + Plants",topic:"science",board:"ZIMSEC",code:"Science 5006",paper:"Q: 1) What does heart do? 2) Photosynthesis equation?",scheme:"A: 1) Pumps blood 2) Sunlight+Water+CO2 → Food+Oxygen",preview:"Page 1: Body → Page 2: Plants"},
+{id:4,title:"Coding — Python: print(), variables, if/else",topic:"coding",board:"Mizarus",code:"PY-101",paper:"Q: Write: 1) print('Hello Zimbabwe!') 2) name='Mizaru' 3) if age>=13: print('Can join')",scheme:"A: Check spelling, quotes, indentation.",preview:"Page 1: print() → Page 2: Variables"},
 {id:5,title:"Business — Profit, Budget, Business Plan",topic:"business",board:"Mizarus",code:"BUS-101",paper:"Q: Selling $10, Cost $6. Profit? Budget $50: 50/30/20 = ?",scheme:"A: Profit $4. Budget: $25 Needs, $15 Wants, $10 Savings.",preview:"Page 1: Profit → Page 2: Budget"},
 {id:6,title:"Maths — Percentages & Profit",topic:"maths",board:"ZIMSEC",code:"Maths 4004",paper:"Q: 50% of 200? Selling $20, Cost $12, Profit %?",scheme:"A: 100. Profit $8 = 40% on cost.",preview:"Page 1: % → Page 2: Profit"}
 ];
 let selectedPack=new Set();
-let currentView={};
-function renderPapers(){
-let list=document.getElementById('papersList');
-let status=document.getElementById('driveStatus');
-status.innerText="✅ Loaded "+PAPERS.length+" verified papers • All syllabus-aligned";
-list.innerHTML="";
-PAPERS.forEach(p=>{
-let div=document.createElement('div');div.className='paper';div.dataset.topic=p.topic;div.dataset.title=p.title.toLowerCase();
-div.innerHTML="<h3><label><input type='checkbox' onchange=\"togglePack("+p.id+",this.checked)\" style='width:auto'> "+p.title+"</label></h3><p><span class='verified'>✅ Verified • "+p.board+" • "+p.code+"</span> • Topic: "+p.topic+"</p><div class='toggle'><button onclick=\"showView("+p.id+",'paper',this)\">📄 Paper</button><button onclick=\"showView("+p.id+",'scheme',this)\">✅ Marking Scheme</button><button onclick=\"showView("+p.id+",'preview',this)\">👁️ Preview / Jump</button><button onclick=\"savePaper("+p.id+")\">💾 Save Offline</button></div><div class='viewer' id='viewer-"+p.id+"'><b>Preview:</b> "+p.preview+"<br><br>Click Paper or Marking Scheme above to switch instantly — no second tab.</div>";
-list.appendChild(div);
-});
-filterPapers();
-}
-function showView(id,type,btn){
-let p=PAPERS.find(x=>x.id===id);let v=document.getElementById('viewer-'+id);
-if(type==='paper')v.innerHTML="<b>📄 PAPER — "+p.title+"</b><br><br>"+p.paper+"<br><br><i>Jump:</i> <button onclick=\"alert('Jumped to Page 1')\">Page 1</button> <button onclick=\"alert('Jumped to Page 2')\">Page 2</button> <button onclick=\"alert('Jumped to Page 3')\">Page 3</button>";
-if(type==='scheme')v.innerHTML="<b>✅ MARKING SCHEME — "+p.title+"</b><br><br>"+p.scheme;
-if(type==='preview')v.innerHTML="<b>👁️ PREVIEW:</b> "+p.preview+"<br><br>Fast preview before download. Data-saver friendly.";
-}
-function filterPapers(){
-let topic=document.getElementById('topicFilter').value;let q=document.getElementById('paperSearch').value.toLowerCase().trim();
-let shown=0;document.querySelectorAll('.paper').forEach(el=>{
-let okTopic=(topic==='all'||el.dataset.topic===topic);let okQ=!q||el.dataset.title.includes(q);
-el.style.display=(okTopic&&okQ)?'block':'none';if(okTopic&&okQ)shown++;
-});
-document.getElementById('papersEmpty').style.display=shown===0?'block':'none';
-document.getElementById('driveStatus').innerText=shown===0?"⚠️ No papers found — request it below!":"✅ Showing "+shown+" papers • Verified • Syllabus-Aligned";
-}
+function renderPapers(){let list=document.getElementById('papersList');list.innerHTML="";PAPERS.forEach(p=>{let div=document.createElement('div');div.className='paper';div.dataset.topic=p.topic;div.dataset.title=p.title.toLowerCase();div.innerHTML="<h3><label><input type='checkbox' onchange=\"togglePack("+p.id+",this.checked)\" style='width:auto'> "+p.title+"</label></h3><p><span class='verified'>✅ Verified • "+p.board+" • "+p.code+"</span> • Topic: "+p.topic+"</p><div class='toggle'><button onclick=\"showView("+p.id+",'paper',this)\">📄 Paper</button><button onclick=\"showView("+p.id+",'scheme',this)\">✅ Marking Scheme</button><button onclick=\"showView("+p.id+",'preview',this)\">👁️ Preview / Jump</button><button onclick=\"savePaper("+p.id+")\">💾 Save Offline</button></div><div class='viewer' id='viewer-"+p.id+"'><b>Preview:</b> "+p.preview+"<br><br>Click Paper or Marking Scheme to switch — no second tab.</div>";list.appendChild(div);});filterPapers();}
+function showView(id,type,btn){let p=PAPERS.find(x=>x.id===id);let v=document.getElementById('viewer-'+id);if(type==='paper')v.innerHTML="<b>📄 PAPER — "+p.title+"</b><br><br>"+p.paper+"<br><br><button onclick=\"alert('Jumped to Page 1')\">Page 1</button> <button onclick=\"alert('Jumped to Page 2')\">Page 2</button>";if(type==='scheme')v.innerHTML="<b>✅ MARKING SCHEME</b><br><br>"+p.scheme;if(type==='preview')v.innerHTML="<b>👁️ PREVIEW:</b> "+p.preview;}
+function filterPapers(){let topic=document.getElementById('topicFilter').value;let q=document.getElementById('paperSearch').value.toLowerCase().trim();let shown=0;document.querySelectorAll('.paper').forEach(el=>{let ok=(topic==='all'||el.dataset.topic===topic)&&(!q||el.dataset.title.includes(q));el.style.display=ok?'block':'none';if(ok)shown++;});document.getElementById('papersEmpty').style.display=shown===0?'block':'none';document.getElementById('driveStatus').innerText=shown===0?"⚠️ No papers — request it below!":"✅ Showing "+shown+" papers • Verified • Syllabus-Aligned";}
 function togglePack(id,checked){if(checked)selectedPack.add(id);else selectedPack.delete(id);document.getElementById('packCount').innerText=selectedPack.size;}
 function clearPack(){selectedPack.clear();document.querySelectorAll('.paper input[type=checkbox]').forEach(c=>c.checked=false);document.getElementById('packCount').innerText=0;document.getElementById('packMsg').innerText="Pack cleared."}
-function downloadPack(){
-if(selectedPack.size===0){document.getElementById('packMsg').innerText="⚠️ Tick at least 1 paper first.";return}
-let text="MIZARUS EXAM PACK — Learn. Grow. Succeed.\n\n";
-PAPERS.filter(p=>selectedPack.has(p.id)).forEach(p=>{text+="=== "+p.title+" ["+p.board+" "+p.code+"] ===\nPAPER:\n"+p.paper+"\n\nMARKING SCHEME:\n"+p.scheme+"\n\n---\n\n"});
-let blob=new Blob([text],{type:'text/plain'});let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='Mizarus-Exam-Pack.txt';a.click();
-document.getElementById('packMsg').innerText="✅ Exam Pack downloaded! "+selectedPack.size+" items in 1 file. Share it!";
-}
-function savePaper(id){try{let saved=JSON.parse(localStorage.getItem('mizarusOffline')||'[]');if(!saved.includes(id))saved.push(id);localStorage.setItem('mizarusOffline',JSON.stringify(saved));alert("Saved offline! You can read it later with no data.");}catch(e){alert("Offline save failed — browser storage blocked. Try again.");}}
-function saveOffline(){try{localStorage.setItem('mizarusOfflinePage','saved');document.getElementById('offlineMsg').innerText="✅ Page saved for offline. Open this site later with no data — it will still open from cache (PWA).";}catch(e){document.getElementById('offlineMsg').innerText="⚠️ Offline save failed — allow browser storage."}}
+function downloadPack(){if(selectedPack.size===0){document.getElementById('packMsg').innerText="⚠️ Tick at least 1 paper first.";return}let text="MIZARUS EXAM PACK — Learn. Grow. Succeed.\n\n";PAPERS.filter(p=>selectedPack.has(p.id)).forEach(p=>{text+="=== "+p.title+" ["+p.board+" "+p.code+"] ===\nPAPER:\n"+p.paper+"\n\nMARKING SCHEME:\n"+p.scheme+"\n\n---\n\n"});let blob=new Blob([text],{type:'text/plain'});let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='Mizarus-Exam-Pack.txt';a.click();document.getElementById('packMsg').innerText="✅ Exam Pack downloaded! "+selectedPack.size+" items in 1 file.";}
+function savePaper(id){try{let s=JSON.parse(localStorage.getItem('mizarusOffline')||'[]');if(!s.includes(id))s.push(id);localStorage.setItem('mizarusOffline',JSON.stringify(s));alert("Saved offline! Read later with no data.");}catch(e){alert("Offline save failed.");}}
+function saveOffline(){try{localStorage.setItem('mizarusOfflinePage','saved');document.getElementById('offlineMsg').innerText="✅ Page saved for offline.";}catch(e){document.getElementById('offlineMsg').innerText="⚠️ Offline save failed."}}
 if('serviceWorker' in navigator){window.addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').catch(()=>{});});}
-
-// --- Syllabus Progress ---
 const SYLLABUS=["Maths — Algebra","English — Essay","Science — Biology","Coding — Python","Business — Profit & Budget","Life Skills — Confidence"];
-function renderSyllabus(){
-let wrap=document.getElementById('progressChecklist');let saved={};try{saved=JSON.parse(localStorage.getItem('mizarusSyllabus')||'{}')}catch(e){}
-wrap.innerHTML="";let done=0;
-SYLLABUS.forEach((t,i)=>{
-let checked=saved[t]?'checked':'';
-if(saved[t])done++;
-wrap.innerHTML+="<label class='check-item'><input type='checkbox' "+checked+" onchange=\"toggleSyllabus('"+t+"',this.checked)\"> "+t+" <span class='verified'>Verified</span></label>";
-});
-let pct=Math.round((done/SYLLABUS.length)*100);
-document.getElementById('syllabusFill').style.width=pct+"%";document.getElementById('syllabusFill').innerText=pct+"%";document.getElementById('syllabusText').innerHTML="<b>"+done+" / "+SYLLABUS.length+" Topics Done</b>";
-}
-function toggleSyllabus(t,checked){let saved={};try{saved=JSON.parse(localStorage.getItem('mizarusSyllabus')||'{}')}catch(e){}saved[t]=checked;try{localStorage.setItem('mizarusSyllabus',JSON.stringify(saved))}catch(e){}renderSyllabus();}
-
-// --- Community / Requests / Votes ---
+function renderSyllabus(){let wrap=document.getElementById('progressChecklist');let saved={};try{saved=JSON.parse(localStorage.getItem('mizarusSyllabus')||'{}')}catch(e){}wrap.innerHTML="";let done=0;SYLLABUS.forEach(t=>{let ch=saved[t]?'checked':'';if(saved[t])done++;wrap.innerHTML+="<label class='check-item'><input type='checkbox' "+ch+" onchange=\"toggleSyllabus('"+t+"',this.checked)\"> "+t+" <span class='verified'>Verified</span></label>";});let pct=Math.round((done/SYLLABUS.length)*100);document.getElementById('syllabusFill').style.width=pct+"%";document.getElementById('syllabusFill').innerText=pct+"%";document.getElementById('syllabusText').innerHTML="<b>"+done+" / "+SYLLABUS.length+" Topics Done</b>";}
+function toggleSyllabus(t,c){let s={};try{s=JSON.parse(localStorage.getItem('mizarusSyllabus')||'{}')}catch(e){}s[t]=c;try{localStorage.setItem('mizarusSyllabus',JSON.stringify(s))}catch(e){}renderSyllabus();}
 function voteReq(id){let el=document.getElementById(id);el.innerText=parseInt(el.innerText)+1;}
-function addRequest(){let t=document.getElementById('reqTitle').value.trim();if(!t){document.getElementById('reqMsg').innerText="Please write what you need first.";return}let d=document.createElement('div');d.className='spec';let vid='vote'+Date.now();d.innerHTML="<b>"+t+"</b> — <span id='"+vid+"'>1</span> votes <button onclick=\"voteReq('"+vid+"')\">👍 Vote</button> <span class='verified'>Requested</span>";document.getElementById('requestList').appendChild(d);document.getElementById('reqMsg').innerText="✅ Request added: "+t+" — Others can now vote!";}
+function addRequest(){let t=document.getElementById('reqTitle').value.trim();if(!t){document.getElementById('reqMsg').innerText="Write what you need first.";return}let d=document.createElement('div');d.className='spec';let vid='vote'+Date.now();d.innerHTML="<b>"+t+"</b> — <span id='"+vid+"'>1</span> votes <button onclick=\"voteReq('"+vid+"')\">👍 Vote</button>";document.getElementById('requestList').appendChild(d);document.getElementById('reqMsg').innerText="✅ Request added: "+t;}
 let commCount=128;
-function postCommunity(){let n=document.getElementById('commName').value.trim()||"Anonymous — Zimbabwe";let m=document.getElementById('commMsg').value.trim()||"Hi everyone! I'm learning with Mizarus!";let d=document.createElement('div');d.className='testimonial';d.innerHTML="<b>👋 "+n+"</b><p>\""+m+"\"</p>";document.getElementById('communityWall').appendChild(d);commCount++;document.getElementById('communityCount').innerText=commCount;alert("Welcome! Your post is on the wall.");}
-function joinCommunity(g){commCount++;document.getElementById('communityCount').innerText=commCount;document.getElementById('communityMsg').innerText="✅ You joined "+g+"! WhatsApp 0787556373 to get added.";}
-
-// --- Know / Lessons / Career ---
+function postCommunity(){let n=document.getElementById('commName').value.trim()||"Anonymous — Zimbabwe";let m=document.getElementById('commMsg').value.trim()||"Hi everyone! I'm learning with Mizarus!";let d=document.createElement('div');d.className='testimonial';d.innerHTML="<b>👋 "+n+"</b><p>\""+m+"\"</p>";document.getElementById('communityWall').appendChild(d);commCount++;document.getElementById('communityCount').innerText=commCount;}
+function joinCommunity(g){commCount++;document.getElementById('communityCount').innerText=commCount;document.getElementById('communityMsg').innerText="✅ You joined "+g+"! WhatsApp 0787556373.";}
 function openKnow(n){document.querySelectorAll('.know-page').forEach(e=>e.classList.remove('active'));let el=document.getElementById('know-'+n);if(el){el.classList.add('active');el.scrollIntoView({behavior:'smooth'})}}
 function closeKnow(){document.querySelectorAll('.know-page').forEach(e=>e.classList.remove('active'));go('knowledge')}
 function openLesson(n){document.querySelectorAll('.lesson').forEach(e=>e.classList.remove('active'));let el=document.getElementById('lesson-'+n);if(el){el.classList.add('active');el.scrollIntoView({behavior:'smooth'})}}
 function closeLessons(){document.querySelectorAll('.lesson').forEach(e=>e.classList.remove('active'));go('courses')}
 function openCareer(n){document.querySelectorAll('.career-page').forEach(e=>e.classList.remove('active'));let el=document.getElementById('career-'+n);if(el){el.classList.add('active');el.scrollIntoView({behavior:'smooth'})}}
 function closeCareer(){document.querySelectorAll('.career-page').forEach(e=>e.classList.remove('active'));go('career')}
-function doQuiz(){let a=document.getElementById('q1').value;let b=document.getElementById('q2').value;let r=document.getElementById('quizResult');if(a==='tech'||b==='tech')r.innerText="💻 Your fit: TECHNOLOGY! Try Web, Coding, AI.";else if(a==='business'||b==='business')r.innerText="💼 Your fit: BUSINESS!";else if(a==='art'||b==='art')r.innerText="🎨 Your fit: CREATIVE ARTS!";else if(a==='health'||b==='health')r.innerText="🏥 Your fit: HEALTH!";else if(a==='agri'||b==='agri')r.innerText="🌾 Your fit: AGRICULTURE!";else r.innerText="💛 Your fit: HELPING PROFESSIONS!";}
+function doQuiz(){let a=document.getElementById('q1').value;let b=document.getElementById('q2').value;let r=document.getElementById('quizResult');if(a==='tech'||b==='tech')r.innerText="💻 Your fit: TECHNOLOGY!";else if(a==='business'||b==='business')r.innerText="💼 Your fit: BUSINESS!";else if(a==='art'||b==='art')r.innerText="🎨 Your fit: CREATIVE ARTS!";else if(a==='health'||b==='health')r.innerText="🏥 Your fit: HEALTH!";else if(a==='agri'||b==='agri')r.innerText="🌾 Your fit: AGRICULTURE!";else r.innerText="💛 Your fit: HELPING PROFESSIONS!";}
 function joinNow(){let name=document.getElementById('joinName').value.trim()||"Mizarus Student";let course=document.getElementById('joinInterest').value;showCert(name,course);alert("Welcome "+name+"! Certificate ready below.");}
 function finishLesson(c){let name=document.getElementById('joinName').value.trim()||"Mizarus Student";showCert(name,c)}
 function showCert(name,c){document.getElementById('certName').innerText=name;document.getElementById('certCourse').innerText=c;document.getElementById('certBox').style.display='block';document.getElementById('certBox').scrollIntoView({behavior:'smooth'})}
 let joins=12;let pledges=47;
 function joinProject(name){joins++;document.getElementById('realStudents').innerText=joins;document.getElementById('projectMsg').innerText="✅ You joined "+name+"! WhatsApp 0787556373."}
-function addPledge(){let n=document.getElementById('pledgeName').value.trim()||"Anonymous — Zimbabwe";let t=document.getElementById('pledgeText').value.trim()||"I pledge to learn and teach others!";let d=document.createElement('div');d.className='testimonial';d.innerHTML="<b>✋ "+n+"</b><p>\""+t+"\"</p>";document.getElementById('pledgeList').appendChild(d);pledges++;document.getElementById('realPledges').innerText=pledges;alert("Pledge added!");}
-function shareMizarus(){let text="Learn coding, careers & past papers FREE! Mizarus Educational Drive — https://mhondamizaru-cpu.github.io/Mhondamapango-Mizaru/";if(navigator.share){navigator.share({title:"Mizarus",text:text,url:"https://mhondamizaru-cpu.github.io/Mhondamapango-Mizaru/"})}else{navigator.clipboard.writeText(text);document.getElementById('shareResult').innerText="✅ Link copied! Paste on WhatsApp, TikTok, Instagram."}}
-function sendContact(){let n=document.getElementById('contactName').value.trim()||"Friend";let m=document.getElementById('contactMsg').value.trim();if(!m){document.getElementById('contactResult').innerText="Please type your message first.";return}document.getElementById('contactResult').innerText="✅ Thank you "+n+"! Message received. Email: Mhondamizaru@gmail.com or WhatsApp 0787556373."}
-function agreeStandards(){let n=document.getElementById('stdName').value.trim()||"Friend";if(!document.getElementById('stdCheck').checked){document.getElementById('stdResult').innerText="Please tick 'I agree' first.";return}document.getElementById('stdResult').innerText="✅ Thank you "+n+"! Welcome to safe community."}
-function agreeTerms(){document.getElementById('termsResult').innerText="✅ Thank you! You agreed to Terms."}
+function addPledge(){let n=document.getElementById('pledgeName').value.trim()||"Anonymous — Zimbabwe";let t=document.getElementById('pledgeText').value.trim()||"I pledge to learn and teach others!";let d=document.createElement('div');d.className='testimonial';d.innerHTML="<b>✋ "+n+"</b><p>\""+t+"\"</p>";document.getElementById('pledgeList').appendChild(d);pledges++;document.getElementById('realPledges').innerText=pledges;}
+function shareMizarus(){let text="Learn coding, careers & past papers FREE! Mizarus — https://mhondamizaru-cpu.github.io/Mhondamapango-Mizaru/";if(navigator.share){navigator.share({title:"Mizarus",text:text,url:"https://mhondamizaru-cpu.github.io/Mhondamapango-Mizaru/"})}else{navigator.clipboard.writeText(text);document.getElementById('shareResult').innerText="✅ Link copied!";}}
+function sendContact(){let n=document.getElementById('contactName').value.trim()||"Friend";let m=document.getElementById('contactMsg').value.trim();if(!m){document.getElementById('contactResult').innerText="Please type your message first.";return}document.getElementById('contactResult').innerText="✅ Thank you "+n+"! Message received. Email: Mhondamizaru@gmail.com";}
+function agreeStandards(){let n=document.getElementById('stdName').value.trim()||"Friend";if(!document.getElementById('stdCheck').checked){document.getElementById('stdResult').innerText="Please tick 'I agree' first.";return}document.getElementById('stdResult').innerText="✅ Thank you "+n+"! Welcome to safe community.";}
+function agreeTerms(){document.getElementById('termsResult').innerText="✅ Thank you! You agreed to Terms.";}
 function openReport(){document.getElementById('reportModal').style.display='flex'}
 function closeReport(){document.getElementById('reportModal').style.display='none'}
-function sendReport(){let type=document.getElementById('reportType').value;let msg=document.getElementById('reportMsg').value.trim();if(!msg){document.getElementById('reportResult').innerText="Please write what happened. You can stay anonymous.";return}document.getElementById('reportResult').innerText="✅ Report received: '"+type+"'. If in danger now, call 116 or 999 or tell trusted adult.";let text=encodeURIComponent("MIZARUS REPORT: "+type+" - "+msg);window.open("https://wa.me/263787556373?text="+text,"_blank")}
+function sendReport(){let type=document.getElementById('reportType').value;let msg=document.getElementById('reportMsg').value.trim();if(!msg){document.getElementById('reportResult').innerText="Please write what happened.";return}document.getElementById('reportResult').innerText="✅ Report received. If in danger now, call 116 or 999.";let text=encodeURIComponent("MIZARUS REPORT: "+type+" - "+msg);window.open("https://wa.me/263787556373?text="+text,"_blank")}
 function calcDependency(){let a=parseFloat(document.getElementById('depKids').value);let b=parseFloat(document.getElementById('depWorkers').value);if(!a||!b){document.getElementById('depResult').innerText="Enter both numbers.";return}document.getElementById('depResult').innerText="Dependency = "+Math.round((a/b)*100)+"%";}
 function calcUnemp(){let a=parseFloat(document.getElementById('unempWant').value);let b=parseFloat(document.getElementById('unempTotal').value);if(!a||!b){document.getElementById('unempResult').innerText="Enter both numbers.";return}document.getElementById('unempResult').innerText="Unemployment = "+Math.round((a/b)*100)+"%";}
 function calcLit(){let a=parseFloat(document.getElementById('litCan').value);let b=parseFloat(document.getElementById('litTotal').value);if(!a||!b){document.getElementById('litResult').innerText="Enter both numbers.";return}document.getElementById('litResult').innerText="Literacy = "+Math.round((a/b)*100)+"%";}
 function calcPov(){let a=parseFloat(document.getElementById('povPoor').value);let b=parseFloat(document.getElementById('povTotal').value);if(!a||!b){document.getElementById('povResult').innerText="Enter both numbers.";return}document.getElementById('povResult').innerText="Poverty = "+Math.round((a/b)*100)+"%";}
-let ecoScore=0;let ecoDone={};function quizEco(q,c){if(ecoDone[q])return;ecoDone[q]=true;if(c){ecoScore++;alert("Correct! ✅")}else{alert("Try again — read lesson above 💪")}document.getElementById('ecoScore').innerText=ecoScore+" / 2"}
 let closedN=6;let openN=5;
 function helpIssue(n){document.getElementById('issueMsg').innerText="✅ Thank you! Help with: "+n+". WhatsApp 0787556373."}
 function closeIssue(btn){let card=btn.parentElement;card.style.background="#e8f5e9";card.innerHTML=card.innerHTML.replace("🔴","✅")+"<p><b>✅ FIXED!</b></p>";closedN++;openN--;document.getElementById('closedCount').innerText=closedN;document.getElementById('openCount').innerText=openN}
