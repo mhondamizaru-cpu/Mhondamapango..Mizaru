@@ -212,7 +212,28 @@ renderPapers();renderSyllabus();
 <style>body.dark{background:#0a1428 !important;color:#fff !important}body.dark .box{background:#13233f !important;color:#fff !important}body.dark .box h2{color:#ffde59 !important}body.dark nav{background:#0a1428 !important}body.dark nav a{color:#ffde59 !important}body.dark .spec,body.dark .lesson-box,body.dark .know,body.dark .testimonial,body.dark .viewer,body.dark .paper{background:#1e335a !important;color:#fff !important}body.dark input,body.dark select,body.dark textarea{background:#1e335a !important;color:#fff !important}</style>
 <script>
 function toggleDark(){document.body.classList.toggle('dark');try{localStorage.setItem('mizarusDark',document.body.classList.contains('dark'))}catch(e){}}
-try{if(localStorage.getItem('mizarusDark')==='true')document.body.classList.add('dark')}catch(e){}
+try{if(localStorage.getItem('mizarusDark')==='true')document.body.classList.add('dark')}catch(e){}<!-- SHARE AT THE END -->
+<div style="text-align:center;padding:20px 16px;border-top:1px solid rgba(255,255,255,.2);margin-top:20px">
+<h3 style="color:#ffde59;margin:0 0 10px">📤 Share Mizarus To The World</h3>
+<p style="font-size:14px;margin:0 0 14px">One share = One child learns to code. Help us reach 10,000 kids!</p>
+<button onclick="shareMizarus()" style="background:#ffc107;color:#001f4d;padding:14px 28px;border-radius:30px;font-weight:900;border:none;cursor:pointer">📤 Share Mizarus →</button>
+<a href="https://wa.me/?text=Learn%20coding%2C%20careers%20%26%20past%20papers%20FREE!%20Mizarus%20%E2%80%94%20https%3A%2F%2Fmhondamizaru-cpu.github.io%2FMhondamapango-Mizaru%2F" target="_blank" style="display:inline-block;background:#25D366;color:#fff;padding:14px 22px;border-radius:30px;text-decoration:none;font-weight:900;margin:6px">💬 Share on WhatsApp</a>
+<button onclick="copyMizarusLink()" style="background:#fff;color:#001f4d;padding:14px 22px;border-radius:30px;font-weight:900;border:none;cursor:pointer;margin:6px">🔗 Copy Link</button>
+<p id="shareResult" style="font-size:13px;font-weight:800;margin-top:10px"></p>
+</div>
+<script>
+function shareMizarus(){
+  let text="Learn coding, careers & past papers FREE! Mizarus — https://mhondamizaru-cpu.github.io/Mhondamapango-Mizaru/";
+  if(navigator.share){navigator.share({title:"Mizarus",text:text,url:"https://mhondamizaru-cpu.github.io/Mhondamapango-Mizaru/"})}
+  else{copyMizarusLink()}
+}
+function copyMizarusLink(){
+  let link="https://mhondamizaru-cpu.github.io/Mhondamapango-Mizaru/";
+  navigator.clipboard.writeText(link).then(()=>{
+    document.getElementById('shareResult').innerText="✅ Link copied! Paste it on WhatsApp / Status / Facebook";
+  });
+}
+</script>
 </script>
 </body>
 </html>
