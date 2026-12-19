@@ -1,0 +1,16 @@
+{
+  "name": "Mizarus Educational Drive",
+  "short_name": "Mizarus",
+  "description": "Mizarus Educational Drive by Mhondamapango Mizaru — Free coding, careers, past papers for youth in Zimbabwe and the world.",
+  "start_url": "index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#001f4d",
+  "theme_color": "#001f4d",
+  "lang": "en",
+  "icons": [
+    {"src": "mizarus-logo.png.jpg","sizes": "192x192","type": "image/jpeg","purpose": "any"},
+    {"src": "mizarus-logo.png.jpg","sizes": "512x512","type": "image/jpeg","purpose": "any"}
+  ]
+}
