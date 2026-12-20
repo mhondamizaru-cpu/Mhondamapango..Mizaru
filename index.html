@@ -8,8 +8,7 @@
 <meta name="theme-color" content="#001f4d">
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:Arial;background:#f2f2f2;padding-bottom:100px;font-size:17px;line-height:1.6}
-header{background:#001f4d;color:#fff;padding:30px 16px;text-align:center}header h1{margin:5px 0;color:#ffde59;font-size:34px}
-.tiny-name{font-size:10px;letter-spacing:10px;margin:0;opacity:.9}
+header{background:#001f4d;color:#fff;padding:30px 16px;text-align:center}header h1{margin:0;color:#ffde59;font-size:34px}
 .card{background:#fff;margin:14px;border-radius:16px;padding:22px}.card h2{margin-top:0;font-size:24px}
 .btn{background:#ffc107;border:none;padding:16px 20px;border-radius:30px;font-weight:900;width:100%;font-size:17px;margin-top:10px;cursor:pointer}
 .btn2{background:#001f4d;color:#fff;border:none;padding:16px 20px;border-radius:30px;font-weight:900;width:100%;font-size:17px;margin-top:10px;cursor:pointer}
@@ -27,7 +26,6 @@ input,select{width:100%;padding:14px;border-radius:12px;border:1px solid #ccc;fo
 <body>
 
 <header id="bluePart">
-<p class="tiny-name">M I Z A R U S</p>
 <h1>🐵 MIZARUS</h1>
 <p><b>Mizarus Educational Drive</b><br>See The Truth. Hear The Students. Speak For Justice.</p>
 <p>Learn coding, careers & past papers FREE!</p>
@@ -102,8 +100,8 @@ function emergencyCall(){alert("🚨 EMERGENCY NUMBERS:\nChildline: 116\nPolice:
 function shareApp(){let link="https://mhondamizaru-cpu.github.io/Mhondamapango-Mizaru/";if(navigator.share){navigator.share({title:"Mizarus Educational Drive",text:"Learn coding, careers & past papers FREE! Mizarus",url:link})}else{copyLink();}}
 function copyLink(){let link="https://mhondamizaru-cpu.github.io/Mhondamapango-Mizaru/";navigator.clipboard.writeText(link).then(()=>{document.getElementById('shareResult').innerText="✅ Link copied! Paste on WhatsApp / Status / Facebook";});}
 
-// EVERY COLOUR - Changes every 10 seconds
-let colours = ["#FF0000","#FF7F00","#FFDE00","#00E400","#0000FF","#4B0082","#9400D3","#FF1493","#00FFFF","#FF69B4","#00FF00","#001f4d"];
+// ONLY CHANGE: Blue part changes colour every 10 seconds
+let colours = ["#001f4d","#0a5c36","#4a148c","#e65100","#b71c1c","#00695c"];
 let ci = 0;
 let bluePart = document.getElementById('bluePart');
 setInterval(function(){
