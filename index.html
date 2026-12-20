@@ -3,109 +3,112 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mizarus Educational Drive - Learn Coding, Careers & Past Papers FREE | Zimbabwe</title>
-<meta name="description" content="Mizarus Educational Drive. Learn coding, careers, ZIMSEC past papers FREE for Zimbabwe students. Harare, Murehwa, Zimbabwe.">
-<meta name="theme-color" content="#001f4d">
+<title>Mizarus - Learn Coding, Careers & Past Papers FREE | Zimbabwe</title>
+<meta name="description" content="Mizarus - Mizaru Educational Drive. Learn coding, careers, ZIMSEC past papers FREE for Zimbabwe students. Harare, Murehwa, Zimbabwe.">
+<meta name="keywords" content="Mizarus, Mizaru, ZIMSEC past papers, learn coding Zimbabwe, free coding Harare, Mhondamapango">
+<meta property="og:title" content="Mizarus - Learn Coding FREE">
+<meta property="og:description" content="Learn coding, careers & past papers FREE! Mizarus Zimbabwe">
+<meta property="og:url" content="https://mhondamizaru-cpu.github.io/Mhondamapango-Mizaru/">
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial;background:#f2f2f2;padding-bottom:90px;font-size:17px;line-height:1.6}
-header{background:#001f4d;color:#fff;padding:30px 16px;text-align:center}
-header h1{margin:0;color:#ffde59;font-size:34px}
-header p{font-size:18px}
-.card{background:#fff;margin:14px;border-radius:16px;padding:22px}
-.card h2{margin-top:0;font-size:24px}
-.btn{background:#ffc107;border:none;padding:16px 20px;border-radius:30px;font-weight:900;width:100%;font-size:17px;margin-top:10px;cursor:pointer}
-.btn2{background:#001f4d;color:#fff;border:none;padding:16px 20px;border-radius:30px;font-weight:900;width:100%;font-size:17px;margin-top:10px;cursor:pointer}
-.nav{position:fixed;bottom:0;left:0;right:0;background:#001f4d;display:flex;padding:8px;z-index:99}
-.nav button{flex:1;background:none;border:none;color:#fff;font-size:15px;font-weight:800;padding:14px;cursor:pointer}
-.nav button.active{color:#ffde59;background:rgba(255,255,255,.1);border-radius:12px}
-.page{display:none}.page.active{display:block}
+body{margin:0;font-family:Arial;background:#001f4d;color:#fff;text-align:center}
+header{padding:40px 16px;background:#001a3d}
+h1{font-size:36px;margin:0;color:#ffde59}
+.tag{font-size:16px;margin:10px 0}
+.btn{display:inline-block;background:#ffc107;color:#001f4d;padding:14px 28px;border-radius:30px;font-weight:900;text-decoration:none;margin:8px}
+.card{background:#fff;color:#001f4d;margin:16px;border-radius:16px;padding:20px;text-align:left}
+.card h2{margin-top:0}
+footer{padding:20px;font-size:13px;opacity:.8}
 </style>
 </head>
 <body>
 
-<header id="bluePart">
+<header>
 <h1>🐵 MIZARUS</h1>
-<p><b>Mizarus Educational Drive</b><br>See The Truth. Hear The Students. Speak For Justice.</p>
+<p class="tag"><b>See The Truth. Hear The Students. Speak For Justice.</b></p>
 <p>Learn coding, careers & past papers FREE!<br>For Zimbabwe students - by a Zimbabwe student.</p>
+<a class="btn" href="#learn">🚀 Start Learning FREE</a>
+<a class="btn" href="#papers" style="background:#fff">📚 Past Papers</a>
 </header>
 
-<!-- PAGE 1: LEARN -->
-<div id="page-learn" class="page active">
-  <div class="card"><h2>💻 Learn Coding FREE</h2><p><b>Week 1:</b> HTML - The bones of a website<br><b>Week 2:</b> CSS - Make it beautiful<br><b>Week 3:</b> JavaScript - Make it work<br><b>Week 4:</b> Build your own website like this one!</p><p><b>No laptop? No problem.</b> You can learn on your phone.</p><button class="btn" onclick="alert('✅ Lesson 1 Done! You are now a coder.')">✅ Mark Lesson 1 Done</button></div>
-  <div class="card"><h2>🎓 Careers</h2><p>What job can you get with coding in Zimbabwe?</p><ul><li>Web Developer - Build websites for businesses</li><li>Graphic Designer - Logos, posters</li><li>IT Support - Fix phones & computers</li><li>Content Creator - YouTube, TikTok, Facebook</li></ul><p><i>"The blessing of the LORD brings wealth, without painful toil for it." - Proverbs 10:22</i></p></div>
-  <div class="card"><h2>📖 Wisdom - Proverbs 10:10-31</h2><p><i>"Hatred stirs up conflict, but love covers over all wrongs." - Proverbs 10:12</i><br><br>Use your words for life, not violence. Use your mouth to build, not to break.</p></div>
+<div class="card" id="learn">
+<h2>💻 1. Learn Coding FREE</h2>
+<p><b>Week 1:</b> What is coding? HTML Basics<br>
+<b>Week 2:</b> CSS - Make it beautiful<br>
+<b>Week 3:</b> JavaScript - Make it work<br>
+<b>Week 4:</b> Build your own website like this one!</p>
+<p><b>No laptop? No problem.</b> You can learn on your phone with this site.</p>
 </div>
 
-<!-- PAGE 2: QUIZ -->
-<div id="page-quiz" class="page">
-  <div class="card"><h2>🧠 Quiz - Test Yourself</h2><p><b>Q1: What does HTML stand for?</b></p><button class="btn" onclick="checkQuiz(true)">HyperText Markup Language</button><button class="btn2" onclick="checkQuiz(false)">HighText Machine Language</button><p id="quizResult" style="font-weight:800"></p></div>
-  <div class="card"><h2>⚖️ Know Your Rights Quiz</h2><p><b>Q: Which Section gives you Freedom of Expression?</b></p><button class="btn" onclick="checkRights(true)">Section 61</button><button class="btn2" onclick="checkRights(false)">Section 20</button><p id="rightsResult" style="font-weight:800"></p></div>
+<div class="card">
+<h2>🎓 2. Careers</h2>
+<p>What job can you get with coding in Zimbabwe?</p>
+<ul>
+<li>Web Developer - Build websites for businesses</li>
+<li>Graphic Designer - Logos, posters</li>
+<li>IT Support - Fix phones & computers</li>
+<li>Content Creator - YouTube, TikTok, Facebook</li>
+</ul>
+<p><i>"The blessing of the LORD brings wealth, without painful toil for it." - Proverbs 10:22</i></p>
 </div>
 
-<!-- PAGE 3: PAPERS -->
-<div id="page-papers" class="page">
-  <div class="card"><h2>📚 ZIMSEC Past Papers</h2><p>Free past papers for:</p><ul><li>Maths - O Level & A Level</li><li>English</li><li>Science / Combined Science</li><li>Computer Science</li></ul><p>Search Google: <b>"ZIMSEC O Level Maths past papers PDF"</b><br>Direct download links coming soon.</p></div>
-  <div class="card"><h2>⚖️ Know Your Rights</h2><p><b>Section 58</b> - Freedom to meet & join a group<br><b>Section 59</b> - Freedom to demonstrate peacefully<br><b>Section 61</b> - Freedom of expression<br><b>Section 67</b> - Political rights - vote for who you want</p><p>Peaceful = Legal. Violence = Illegal.</p></div>
-  <div class="card"><h2>🛡️ Child Safety</h2><p><b>5 Rules To Stay Safe:</b><br>1. Never go alone to far places<br>2. Never follow strangers<br>3. Stay where people can see you<br>4. Say NO and run if scared<br>5. Tell a trusted adult - Childline 116</p></div>
+<div class="card" id="papers">
+<h2>📚 3. ZIMSEC Past Papers</h2>
+<p>Free past papers for:</p>
+<ul>
+<li>Maths - O Level & A Level</li>
+<li>English</li>
+<li>Science / Combined Science</li>
+<li>Computer Science</li>
+</ul>
+<p><b>Coming Soon:</b> Download links will be added here. Follow our WhatsApp Channel for updates.</p>
 </div>
 
-<!-- PAGE 4: SHARE -->
-<div id="page-share" class="page">
-  <div class="card"><h2>📤 Share Mizarus Educational Drive</h2><p>One share = One child learns to code. Help us reach 10,000 kids!</p><button class="btn" onclick="shareApp()">📤 Share Mizarus →</button><button class="btn2" onclick="copyLink()">🔗 Copy Link</button><p id="shareResult" style="font-weight:800"></p></div>
-  <div class="card"><h2>📞 Contact</h2><p>Harare, Zimbabwe<br>Mizarus Educational Drive<br>Made with ❤️ for 10,000 Zimbabwe kids</p></div>
+<div class="card">
+<h2>⚖️ 4. Know Your Rights</h2>
+<p><b>Section 58</b> - Freedom to meet & join a group<br>
+<b>Section 59</b> - Freedom to demonstrate peacefully<br>
+<b>Section 61</b> - Freedom of expression<br>
+<b>Section 67</b> - Political rights - vote for who you want</p>
+<p>Peaceful = Legal. Violence = Illegal.</p>
 </div>
 
-<nav class="nav">
-  <button id="nav-learn" class="active" onclick="goTo('learn')">📖 Learn</button>
-  <button id="nav-quiz" onclick="goTo('quiz')">🧠 Quiz</button>
-  <button id="nav-papers" onclick="goTo('papers')">📚 Papers</button>
-  <button id="nav-share" onclick="goTo('share')">📤 Share</button>
-</nav>
+<div class="card">
+<h2>🛡️ 5. Child Safety</h2>
+<p><b>5 Rules To Stay Safe:</b><br>
+1. Never go alone to far places<br>
+2. Never follow strangers<br>
+3. Stay where people can see you<br>
+4. Say NO and run if scared<br>
+5. Tell a trusted adult - Childline 116</p>
+</div>
 
+<footer>
+<h3>📞 Contact</h3>
+<p>Harare, Zimbabwe<br>Mizaru Educational Drive</p>
+<p>Made with ❤️ for 10,000 Zimbabwe kids</p>
+
+<!-- SHARE AT THE END -->
+<div style="text-align:center;padding:20px 16px;border-top:1px solid rgba(255,255,255,.2);margin-top:20px">
+<h3 style="color:#ffde59;margin:0 0 10px">📤 Share Mizarus To The World</h3>
+<p style="font-size:14px;margin:0 0 14px">One share = One child learns to code. Help us reach 10,000 kids!</p>
+<button onclick="shareMizarus()" style="background:#ffc107;color:#001f4d;padding:14px 28px;border-radius:30px;font-weight:900;border:none;cursor:pointer">📤 Share Mizarus →</button>
+<a href="https://wa.me/?text=Learn%20coding%2C%20careers%20%26%20past%20papers%20FREE!%20Mizarus%20%E2%80%94%20https%3A%2F%2Fmhondamizaru-cpu.github.io%2FMhondamapango-Mizaru%2F" target="_blank" style="display:inline-block;background:#25D366;color:#fff;padding:14px 22px;border-radius:30px;text-decoration:none;font-weight:900;margin:6px">💬 Share on WhatsApp</a>
+<button onclick="copyMizarusLink()" style="background:#fff;color:#001f4d;padding:14px 22px;border-radius:30px;font-weight:900;border:none;cursor:pointer;margin:6px">🔗 Copy Link</button>
+<p id="shareResult" style="font-size:13px;font-weight:800;margin-top:10px"></p>
+</div>
 <script>
-// TABS - FIXED VERSION
-function goTo(page){
-  var pages = document.querySelectorAll('.page');
-  for(var i=0;i<pages.length;i++){ pages[i].classList.remove('active'); }
-  var target = document.getElementById('page-'+page);
-  if(target){ target.classList.add('active'); }
-
-  var btns = document.querySelectorAll('.nav button');
-  for(var j=0;j<btns.length;j++){ btns[j].classList.remove('active'); }
-  var navBtn = document.getElementById('nav-'+page);
-  if(navBtn){ navBtn.classList.add('active'); }
-
-  window.scrollTo(0,0);
+function shareMizarus(){
+  let text="Learn coding, careers & past papers FREE! Mizarus — https://mhondamizaru-cpu.github.io/Mhondamapango-Mizaru/";
+  if(navigator.share){navigator.share({title:"Mizarus",text:text,url:"https://mhondamizaru-cpu.github.io/Mhondamapango-Mizaru/"})}
+  else{copyMizarusLink()}
 }
-function checkQuiz(correct){
-  var el = document.getElementById('quizResult');
-  if(el){ el.innerText = correct ? "✅ CORRECT! You are a coder!" : "❌ Try again! Hint: HyperText..."; }
+function copyMizarusLink(){
+  let link="https://mhondamizaru-cpu.github.io/Mhondamapango-Mizaru/";
+  navigator.clipboard.writeText(link).then(()=>{
+    document.getElementById('shareResult').innerText="✅ Link copied! Paste it on WhatsApp / Status / Facebook";
+  });
 }
-function checkRights(correct){
-  var el = document.getElementById('rightsResult');
-  if(el){ el.innerText = correct ? "✅ CORRECT! Section 61 = Freedom of Expression" : "❌ Try again! It's Section 61"; }
-}
-function shareApp(){
-  var link="https://mhondamizaru-cpu.github.io/Mhondamapango-Mizaru/";
-  if(navigator.share){navigator.share({title:"Mizarus Educational Drive",text:"Learn coding, careers & past papers FREE! Mizarus",url:link})} else {copyLink();}
-}
-function copyLink(){
-  var link="https://mhondamizaru-cpu.github.io/Mhondamapango-Mizaru/";
-  navigator.clipboard.writeText(link).then(function(){document.getElementById('shareResult').innerText="✅ Link copied! Paste on WhatsApp / Status / Facebook";});
-}
-
-// BLUE PART CHANGES COLOUR EVERY 10 SECONDS - ONLY ADDITION
-var colours = ["#001f4d","#0a5c36","#4a148c","#e65100","#b71c1c","#00695c"];
-var ci = 0;
-var bluePart = document.getElementById('bluePart');
-setInterval(function(){
-  ci = (ci + 1) % colours.length;
-  if(bluePart){
-    bluePart.style.transition = "background 1s ease";
-    bluePart.style.background = colours[ci];
-  }
-}, 10000);
 </script>
+</footer>
 </body>
 </html>
