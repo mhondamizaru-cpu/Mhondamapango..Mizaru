@@ -100,7 +100,7 @@ function emergencyCall(){alert("🚨 EMERGENCY NUMBERS:\nChildline: 116\nPolice:
 function shareApp(){let link="https://mhondamizaru-cpu.github.io/Mhondamapango-Mizaru/";if(navigator.share){navigator.share({title:"Mizarus Educational Drive",text:"Learn coding, careers & past papers FREE! Mizarus",url:link})}else{copyLink();}}
 function copyLink(){let link="https://mhondamizaru-cpu.github.io/Mhondamapango-Mizaru/";navigator.clipboard.writeText(link).then(()=>{document.getElementById('shareResult').innerText="✅ Link copied! Paste on WhatsApp / Status / Facebook";});}
 
-// ONLY CHANGE: Blue part changes colour every 10 seconds
+// BLUE PART CHANGES COLOUR EVERY 10 SECONDS
 let colours = ["#001f4d","#0a5c36","#4a148c","#e65100","#b71c1c","#00695c"];
 let ci = 0;
 let bluePart = document.getElementById('bluePart');
